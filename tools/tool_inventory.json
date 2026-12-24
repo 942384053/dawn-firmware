@@ -1,0 +1,753 @@
+{
+  "generated_at": "2026-12-24T12:34:00.307051+00:00",
+  "repo_root": "/home/lin/Work/FirmwareWork/firmware-decrypt-web",
+  "venv_python": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/python",
+  "venv_bin": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin",
+  "tools_bin": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/bin",
+  "summary": {
+    "tools_total": 63,
+    "tools_available": 63,
+    "tools_missing": 0,
+    "python_libs_total": 17,
+    "python_libs_available": 17,
+    "smoke_tests_passed": 8,
+    "smoke_tests_total": 8
+  },
+  "tools": {
+    "unblob": {
+      "name": "unblob",
+      "category": "extractor",
+      "vendor": "Generic",
+      "description": "Generic extractor (unblob)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/unblob",
+      "version": "26.11.26",
+      "status": "available",
+      "command": "unblob --depth 3 -e {outdir} {input}"
+    },
+    "binwalk": {
+      "name": "binwalk",
+      "category": "extractor",
+      "vendor": "Generic",
+      "description": "Generic extractor (binwalk)",
+      "path": "/usr/bin/binwalk",
+      "version": "Binwalk v2.3.3",
+      "status": "available",
+      "command": "binwalk -e -M -C {outdir} {input}"
+    },
+    "sasquatch": {
+      "name": "sasquatch",
+      "category": "extractor",
+      "vendor": "Generic / SquashFS",
+      "description": "Generic / SquashFS extractor (sasquatch)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/bin/sasquatch",
+      "version": "unsquashfs version 4.5.1 (2022/03/17)",
+      "status": "available",
+      "command": "sasquatch -d {outdir} {input}"
+    },
+    "sasquatch-v4be": {
+      "name": "sasquatch-v4be",
+      "category": "extractor",
+      "vendor": "Generic / SquashFS BE",
+      "description": "Generic / SquashFS BE extractor (sasquatch-v4be)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/bin/sasquatch-v4be",
+      "version": "unsquashfs version 4.5.1 (2022/03/17)",
+      "status": "available",
+      "command": "sasquatch-v4be -d {outdir} {input}"
+    },
+    "unsquashfs": {
+      "name": "unsquashfs",
+      "category": "extractor",
+      "vendor": "Generic / SquashFS",
+      "description": "Generic / SquashFS extractor (unsquashfs)",
+      "path": "/usr/bin/unsquashfs",
+      "version": "unsquashfs version 4.6.1 (2023/03/25)",
+      "status": "available",
+      "command": "unsquashfs -d {outdir} {input}"
+    },
+    "ubireader_extract_files": {
+      "name": "ubireader_extract_files",
+      "category": "extractor",
+      "vendor": "Generic / UBI",
+      "description": "Generic / UBI extractor (ubireader_extract_files)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/ubireader_extract_files",
+      "version": "usage: ubireader_extract_files [options] filepath",
+      "status": "available",
+      "command": "ubireader_extract_files -o {outdir} {input}"
+    },
+    "ubireader_extract_images": {
+      "name": "ubireader_extract_images",
+      "category": "extractor",
+      "vendor": "Generic / UBI",
+      "description": "Generic / UBI extractor (ubireader_extract_images)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/ubireader_extract_images",
+      "version": "usage: ubireader_extract_images [options] filepath",
+      "status": "available",
+      "command": "ubireader_extract_images -o {outdir} {input}"
+    },
+    "ubireader_display_info": {
+      "name": "ubireader_display_info",
+      "category": "analyzer",
+      "vendor": "Generic / UBI",
+      "description": "Generic / UBI analyzer (ubireader_display_info)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/ubireader_display_info",
+      "version": "usage: ubireader_display_info [options] filepath",
+      "status": "available",
+      "command": "ubireader_display_info {input}"
+    },
+    "jefferson": {
+      "name": "jefferson",
+      "category": "extractor",
+      "vendor": "Generic / JFFS2",
+      "description": "Generic / JFFS2 extractor (jefferson)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/jefferson",
+      "version": "Usage: jefferson [OPTIONS] FILE",
+      "status": "available",
+      "command": "jefferson -d {outdir} {input}"
+    },
+    "7z": {
+      "name": "7z",
+      "category": "extractor",
+      "vendor": "Generic / Archive",
+      "description": "Generic / Archive extractor (7z)",
+      "path": "/usr/bin/7z",
+      "version": "7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20",
+      "status": "available",
+      "command": "7z x -y -o{outdir} {input}"
+    },
+    "lz4": {
+      "name": "lz4",
+      "category": "extractor",
+      "vendor": "Generic / LZ4",
+      "description": "Generic / LZ4 extractor (lz4)",
+      "path": "/usr/bin/lz4",
+      "version": "*** LZ4 command line interface 64-bits v1.9.4, by Yann Collet ***",
+      "status": "available",
+      "command": "lz4 -d -f {input} {output}"
+    },
+    "zstd": {
+      "name": "zstd",
+      "category": "extractor",
+      "vendor": "Generic / ZSTD",
+      "description": "Generic / ZSTD extractor (zstd)",
+      "path": "/usr/bin/zstd",
+      "version": "*** Zstandard CLI (64-bit) v1.5.5, by Yann Collet ***",
+      "status": "available",
+      "command": "zstd -d -f {input} -o {output}"
+    },
+    "lzip": {
+      "name": "lzip",
+      "category": "extractor",
+      "vendor": "Generic / LZIP",
+      "description": "Generic / LZIP extractor (lzip)",
+      "path": "/usr/bin/lzip",
+      "version": "lzip 1.24.1",
+      "status": "available",
+      "command": "lzip -d -k {input}"
+    },
+    "lziprecover": {
+      "name": "lziprecover",
+      "category": "extractor",
+      "vendor": "Generic / LZIP",
+      "description": "Generic / LZIP extractor (lziprecover)",
+      "path": "/usr/bin/lziprecover",
+      "version": "lziprecover 1.24",
+      "status": "available",
+      "command": "lziprecover -d {input}"
+    },
+    "lzop": {
+      "name": "lzop",
+      "category": "extractor",
+      "vendor": "Generic / LZO",
+      "description": "Generic / LZO extractor (lzop)",
+      "path": "/usr/bin/lzop",
+      "version": "lzop 1.04",
+      "status": "available",
+      "command": "lzop -d {input}"
+    },
+    "unar": {
+      "name": "unar",
+      "category": "extractor",
+      "vendor": "Generic / Archive",
+      "description": "Generic / Archive extractor (unar)",
+      "path": "/usr/bin/unar",
+      "version": "v1.10.1",
+      "status": "available",
+      "command": "unar -o {outdir} {input}"
+    },
+    "cpio": {
+      "name": "cpio",
+      "category": "extractor",
+      "vendor": "Generic / CPIO",
+      "description": "Generic / CPIO extractor (cpio)",
+      "path": "/usr/bin/cpio",
+      "version": "cpio (GNU cpio) 2.15",
+      "status": "available",
+      "command": "cpio -idmv --no-absolute-filenames"
+    },
+    "dumpimage": {
+      "name": "dumpimage",
+      "category": "extractor",
+      "vendor": "U-Boot / FIT",
+      "description": "U-Boot / FIT extractor (dumpimage)",
+      "path": "/usr/bin/dumpimage",
+      "version": "dumpimage version 2025.10",
+      "status": "available",
+      "command": "dumpimage -l {input}"
+    },
+    "mkimage": {
+      "name": "mkimage",
+      "category": "analyzer",
+      "vendor": "U-Boot",
+      "description": "U-Boot analyzer (mkimage)",
+      "path": "/usr/bin/mkimage",
+      "version": "mkimage version 2025.10",
+      "status": "available",
+      "command": "mkimage -l {input}"
+    },
+    "dtc": {
+      "name": "dtc",
+      "category": "analyzer",
+      "vendor": "Device Tree",
+      "description": "Device Tree analyzer (dtc)",
+      "path": "/usr/bin/dtc",
+      "version": "Version: DTC 1.7.0",
+      "status": "available",
+      "command": "dtc -I dtb -O dts {input}"
+    },
+    "debugfs": {
+      "name": "debugfs",
+      "category": "extractor",
+      "vendor": "Generic / extFS",
+      "description": "Generic / extFS extractor (debugfs)",
+      "path": "/usr/sbin/debugfs",
+      "version": "debugfs 1.47.0 (5-Feb-2023)",
+      "status": "available",
+      "command": "debugfs -R 'rdump / {outdir}' {input}"
+    },
+    "fsck.erofs": {
+      "name": "fsck.erofs",
+      "category": "extractor",
+      "vendor": "Android / EROFS",
+      "description": "Android / EROFS extractor (fsck.erofs)",
+      "path": "/usr/bin/fsck.erofs",
+      "version": "usage: [options] IMAGE",
+      "status": "available",
+      "command": "fsck.erofs --extract={outdir} {input}"
+    },
+    "simg2img": {
+      "name": "simg2img",
+      "category": "extractor",
+      "vendor": "Android / Sparse",
+      "description": "Android / Sparse extractor (simg2img)",
+      "path": "/usr/bin/simg2img",
+      "version": "Usage: simg2img <sparse_image_files> <raw_image_file>",
+      "status": "available",
+      "command": "simg2img {input} {output}"
+    },
+    "partclone.restore": {
+      "name": "partclone.restore",
+      "category": "extractor",
+      "vendor": "Generic / Partclone",
+      "description": "Generic / Partclone extractor (partclone.restore)",
+      "path": "/usr/sbin/partclone.restore",
+      "version": "Partclone : v0.3.27 (0882b2de94f05d3ad81304872cbd3dff02105239)",
+      "status": "available",
+      "command": "partclone.restore -s {input} -o {output}"
+    },
+    "cabextract": {
+      "name": "cabextract",
+      "category": "extractor",
+      "vendor": "Generic / CAB",
+      "description": "Generic / CAB extractor (cabextract)",
+      "path": "/usr/bin/cabextract",
+      "version": "cabextract version 1.11",
+      "status": "available",
+      "command": "cabextract -d {outdir} {input}"
+    },
+    "cramfsswap": {
+      "name": "cramfsswap",
+      "category": "extractor",
+      "vendor": "Generic / CramFS",
+      "description": "Generic / CramFS extractor (cramfsswap)",
+      "path": "/usr/bin/cramfsswap",
+      "version": "Usage: /usr/bin/cramfsswap <in> <out>",
+      "status": "available",
+      "command": "cramfsswap {input} {output}"
+    },
+    "lha": {
+      "name": "lha",
+      "category": "extractor",
+      "vendor": "Generic / LHA",
+      "description": "Generic / LHA extractor (lha)",
+      "path": "/usr/bin/lha",
+      "version": "Lhasa v0.4.0 command line LHA tool  - Copyright (C) 2011,2012 Simon Howard",
+      "status": "available",
+      "command": "lha xw={outdir} {input}"
+    },
+    "unrar-free": {
+      "name": "unrar-free",
+      "category": "extractor",
+      "vendor": "Generic / RAR",
+      "description": "Generic / RAR extractor (unrar-free)",
+      "path": "/usr/bin/unrar-free",
+      "version": "unrar-free 0.1.3",
+      "status": "available",
+      "command": "unrar-free -x {input} {outdir}"
+    },
+    "file": {
+      "name": "file",
+      "category": "analyzer",
+      "vendor": "Generic",
+      "description": "Generic analyzer (file)",
+      "path": "/usr/bin/file",
+      "version": "file-5.45",
+      "status": "available",
+      "command": "file -b {input}"
+    },
+    "strings": {
+      "name": "strings",
+      "category": "analyzer",
+      "vendor": "Generic",
+      "description": "Generic analyzer (strings)",
+      "path": "/usr/bin/strings",
+      "version": "GNU strings (GNU Binutils for Ubuntu) 2.42",
+      "status": "available",
+      "command": "strings -n 6 {input}"
+    },
+    "readelf": {
+      "name": "readelf",
+      "category": "analyzer",
+      "vendor": "Generic / ELF",
+      "description": "Generic / ELF analyzer (readelf)",
+      "path": "/usr/bin/readelf",
+      "version": "GNU readelf (GNU Binutils for Ubuntu) 2.42",
+      "status": "available",
+      "command": "readelf -h {input}"
+    },
+    "openssl": {
+      "name": "openssl",
+      "category": "crypto",
+      "vendor": "Generic",
+      "description": "Generic crypto (openssl)",
+      "path": "/usr/bin/openssl",
+      "version": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)",
+      "status": "available",
+      "command": "openssl enc -d -aes-128-cbc -in {input} -out {output}"
+    },
+    "buffalo-enc": {
+      "name": "buffalo-enc",
+      "category": "decryptor",
+      "vendor": "Buffalo",
+      "description": "Buffalo decryptor (buffalo-enc)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/bin/buffalo-enc",
+      "version": "Usage: buffalo-enc [OPTIONS...]",
+      "status": "available",
+      "command": "buffalo-enc -d -i {input} -o {output}"
+    },
+    "buffalo-tag": {
+      "name": "buffalo-tag",
+      "category": "analyzer",
+      "vendor": "Buffalo",
+      "description": "Buffalo analyzer (buffalo-tag)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/bin/buffalo-tag",
+      "version": "Usage: buffalo-tag [OPTIONS...]",
+      "status": "available",
+      "command": "buffalo-tag -h"
+    },
+    "tplink-safeloader": {
+      "name": "tplink-safeloader",
+      "category": "decryptor",
+      "vendor": "TP-Link",
+      "description": "TP-Link decryptor (tplink-safeloader)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/bin/tplink-safeloader",
+      "version": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/bin/tplink-safeloader: option requires an argument -- 'h'",
+      "status": "available",
+      "command": "tplink-safeloader -z {input} -o {output}"
+    },
+    "mktplinkfw": {
+      "name": "mktplinkfw",
+      "category": "analyzer",
+      "vendor": "TP-Link",
+      "description": "TP-Link analyzer (mktplinkfw)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/bin/mktplinkfw",
+      "version": "Usage: mktplinkfw [OPTIONS...]",
+      "status": "available",
+      "command": "mktplinkfw -i {input}"
+    },
+    "mktplinkfw2": {
+      "name": "mktplinkfw2",
+      "category": "analyzer",
+      "vendor": "TP-Link",
+      "description": "TP-Link analyzer (mktplinkfw2)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/bin/mktplinkfw2",
+      "version": "Usage: mktplinkfw2 [OPTIONS...]",
+      "status": "available",
+      "command": "mktplinkfw2 -i {input}"
+    },
+    "asustrx": {
+      "name": "asustrx",
+      "category": "analyzer",
+      "vendor": "ASUS",
+      "description": "ASUS analyzer (asustrx)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/bin/asustrx",
+      "version": "Usage:",
+      "status": "available",
+      "command": "asustrx -i {input}"
+    },
+    "otrx": {
+      "name": "otrx",
+      "category": "decryptor",
+      "vendor": "ASUS / Broadcom TRX",
+      "description": "ASUS / Broadcom TRX decryptor (otrx)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/bin/otrx",
+      "version": "Usage:",
+      "status": "available",
+      "command": "otrx extract {input}"
+    },
+    "trx": {
+      "name": "trx",
+      "category": "analyzer",
+      "vendor": "ASUS / Broadcom TRX",
+      "description": "ASUS / Broadcom TRX analyzer (trx)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/bin/trx",
+      "version": "mjn3's trx replacement - v0.81.1",
+      "status": "available",
+      "command": "trx"
+    },
+    "mkchkimg": {
+      "name": "mkchkimg",
+      "category": "analyzer",
+      "vendor": "Netgear",
+      "description": "Netgear analyzer (mkchkimg)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/bin/mkchkimg",
+      "version": "Usage: mkchkimg -o output -k kernel [-f filesys] [-b board_id] [-r region]",
+      "status": "available",
+      "command": "mkchkimg -h"
+    },
+    "zytrx": {
+      "name": "zytrx",
+      "category": "analyzer",
+      "vendor": "ZyXEL",
+      "description": "ZyXEL analyzer (zytrx)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/bin/zytrx",
+      "version": "Usage:",
+      "status": "available",
+      "command": "zytrx"
+    },
+    "zyimage": {
+      "name": "zyimage",
+      "category": "analyzer",
+      "vendor": "ZyXEL",
+      "description": "ZyXEL analyzer (zyimage)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/bin/zyimage",
+      "version": "Not open input file (null)",
+      "status": "available",
+      "command": "zyimage"
+    },
+    "dlink-sge-image": {
+      "name": "dlink-sge-image",
+      "category": "decryptor",
+      "vendor": "D-Link SGE",
+      "description": "D-Link SGE decryptor (dlink-sge-image)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/bin/dlink-sge-image",
+      "version": "Usage:",
+      "status": "available",
+      "command": "dlink-sge-image -h"
+    },
+    "mkdlinkfw": {
+      "name": "mkdlinkfw",
+      "category": "analyzer",
+      "vendor": "D-Link",
+      "description": "D-Link analyzer (mkdlinkfw)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/bin/mkdlinkfw",
+      "version": "Usage: mkdlinkfw [OPTIONS...]",
+      "status": "available",
+      "command": "mkdlinkfw -h"
+    },
+    "dlink-imgdecrypt": {
+      "name": "dlink-imgdecrypt",
+      "category": "decryptor",
+      "vendor": "D-Link SHRS",
+      "description": "D-Link SHRS decryptor (dlink-imgdecrypt)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/bin/dlink-imgdecrypt",
+      "version": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/bin/dlink-imgdecrypt <sourceFile>",
+      "status": "available",
+      "command": "dlink-imgdecrypt {input}"
+    },
+    "dlink_decrypt": {
+      "name": "dlink_decrypt",
+      "category": "decryptor",
+      "vendor": "D-Link",
+      "description": "D-Link decryptor (dlink_decrypt)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/dlink_decrypt.py",
+      "version": "usage: dlink_decrypt.py [-h] -i INPUT -o OUTPUT [-p PASSWORD] [--json]",
+      "status": "available",
+      "command": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/python /home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/dlink_decrypt.py -i {input} -o {output} --json"
+    },
+    "buffalo_decrypt": {
+      "name": "buffalo_decrypt",
+      "category": "decryptor",
+      "vendor": "Buffalo",
+      "description": "Buffalo decryptor (buffalo_decrypt)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/buffalo_decrypt.py",
+      "version": "usage: buffalo_decrypt.py [-h] -i INPUT -o OUTPUT [--json]",
+      "status": "available",
+      "command": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/python /home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/buffalo_decrypt.py -i {input} -o {output} --json"
+    },
+    "draytek_decrypt": {
+      "name": "draytek_decrypt",
+      "category": "decryptor",
+      "vendor": "DrayTek",
+      "description": "DrayTek decryptor (draytek_decrypt)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/draytek_decrypt.py",
+      "version": "usage: draytek_decrypt.py [-h] -i INPUT -o OUTPUT_DIR [-k KEY] [--json]",
+      "status": "available",
+      "command": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/python /home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/draytek_decrypt.py -i {input} -o {outdir} --json"
+    },
+    "hikvision_decrypt": {
+      "name": "hikvision_decrypt",
+      "category": "decryptor",
+      "vendor": "Hikvision",
+      "description": "Hikvision decryptor (hikvision_decrypt)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/hikvision_decrypt.py",
+      "version": "usage: hikvision_decrypt.py [-h] -i INPUT -o OUTPUT_DIR [--json]",
+      "status": "available",
+      "command": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/python /home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/hikvision_decrypt.py -i {input} -o {outdir} --json"
+    },
+    "dahua_unpack": {
+      "name": "dahua_unpack",
+      "category": "decryptor",
+      "vendor": "Dahua",
+      "description": "Dahua decryptor (dahua_unpack)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/dahua_unpack.py",
+      "version": "usage: dahua_unpack.py [-h] -i INPUT -o OUTPUT_DIR [--json]",
+      "status": "available",
+      "command": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/python /home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/dahua_unpack.py -i {input} -o {outdir} --json"
+    },
+    "qnap_decrypt": {
+      "name": "qnap_decrypt",
+      "category": "decryptor",
+      "vendor": "QNAP",
+      "description": "QNAP decryptor (qnap_decrypt)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/qnap_decrypt.py",
+      "version": "usage: qnap_decrypt.py [-h] -i INPUT -o OUTPUT [-k KEY] [--json]",
+      "status": "available",
+      "command": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/python /home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/qnap_decrypt.py -i {input} -o {output} --json"
+    },
+    "zte_config_decrypt": {
+      "name": "zte_config_decrypt",
+      "category": "config_decryptor",
+      "vendor": "ZTE",
+      "description": "ZTE config_decryptor (zte_config_decrypt)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/zte_config_decrypt.py",
+      "version": "usage: zte_config_decrypt.py [-h] -i INPUT -o OUTPUT [-k KEY] [--iv IV]",
+      "status": "available",
+      "command": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/python /home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/zte_config_decrypt.py -i {input} -o {output} --json"
+    },
+    "tplink_config_decrypt": {
+      "name": "tplink_config_decrypt",
+      "category": "config_decryptor",
+      "vendor": "TP-Link",
+      "description": "TP-Link config_decryptor (tplink_config_decrypt)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/tplink_config_decrypt.py",
+      "version": "usage: tplink_config_decrypt.py [-h] -i INPUT -o OUTPUT [--json]",
+      "status": "available",
+      "command": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/python /home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/tplink_config_decrypt.py -i {input} -o {output} --json"
+    },
+    "unitree_decrypt": {
+      "name": "unitree_decrypt",
+      "category": "decryptor",
+      "vendor": "Unitree",
+      "description": "Unitree decryptor (unitree_decrypt)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/unitree_decrypt.py",
+      "version": "usage: unitree_decrypt.py [-h] -i INPUT -o OUTPUT_DIR [--json]",
+      "status": "available",
+      "command": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/python /home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/unitree_decrypt.py -i {input} -o {outdir} --json"
+    },
+    "dlink-dec.py": {
+      "name": "dlink-dec.py",
+      "category": "decryptor",
+      "vendor": "D-Link",
+      "description": "D-Link decryptor (dlink-dec.py)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/src/dlink-decrypt/dlink-dec.py",
+      "version": "usage: dlink-dec.py [-h] -i INP -o OUT [-m {dec,enc}]",
+      "status": "available",
+      "command": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/python /home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/src/dlink-decrypt/dlink-dec.py -i {input} -o {output} -m dec"
+    },
+    "UniTEABag.py": {
+      "name": "UniTEABag.py",
+      "category": "decryptor",
+      "vendor": "Unitree",
+      "description": "Unitree decryptor (UniTEABag.py)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/src/UniTEABag/UniTEABag.py",
+      "version": "+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+",
+      "status": "available",
+      "command": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/python /home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/src/UniTEABag/UniTEABag.py -d -i {input} -o {output} -x"
+    },
+    "tpconf_bin_xml.py": {
+      "name": "tpconf_bin_xml.py",
+      "category": "config_decryptor",
+      "vendor": "TP-Link",
+      "description": "TP-Link config_decryptor (tpconf_bin_xml.py)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/src/tpconf_bin_xml/tpconf_bin_xml.py",
+      "version": "usage: tpconf_bin_xml.py [-h] [-l] [-n] [-s] [-o] infile outfile",
+      "status": "available",
+      "command": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/python /home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/src/tpconf_bin_xml/tpconf_bin_xml.py {input} {output}"
+    },
+    "synodecrypt.py": {
+      "name": "synodecrypt.py",
+      "category": "decryptor",
+      "vendor": "Synology",
+      "description": "Synology decryptor (synodecrypt.py)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/src/synodecrypt/synodecrypt.py",
+      "version": "usage: synodecrypt.py [-h] [-o OUTPUT] [-v] [-k KEYTYPE] [-f KEYFILE] [-d]",
+      "status": "available",
+      "command": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/python /home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/src/synodecrypt/synodecrypt.py -o {output} {input}"
+    },
+    "zyxel_decrypter.py": {
+      "name": "zyxel_decrypter.py",
+      "category": "config_decryptor",
+      "vendor": "ZyXEL",
+      "description": "ZyXEL config_decryptor (zyxel_decrypter.py)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/src/zyxel_password_decrypter/zyxel_decrypter.py",
+      "version": "usage: zyxel_decrypter.py [-h] --in FILENAME",
+      "status": "available",
+      "command": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/python /home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/src/zyxel_password_decrypter/zyxel_decrypter.py --in {input}"
+    },
+    "forticrack_v8.py": {
+      "name": "forticrack_v8.py",
+      "category": "decryptor",
+      "vendor": "Fortinet FortiOS",
+      "description": "Fortinet FortiOS decryptor (forticrack_v8.py)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/src/forticrack_v8/forticrack_v8.py",
+      "version": "[x] Usage: python3 /home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/src/forticrack_v8/forticrack_v8.py <.out file> [FGT|FFW]",
+      "status": "available",
+      "command": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/python /home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/src/forticrack_v8/forticrack_v8.py {input} FGT"
+    },
+    "dji_imah_fwsig.py": {
+      "name": "dji_imah_fwsig.py",
+      "category": "decryptor",
+      "vendor": "DJI",
+      "description": "DJI decryptor (dji_imah_fwsig.py)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/src/dji-firmware-tools/dji_imah_fwsig.py",
+      "version": "usage: dji_imah_fwsig.py [-h] [-i SIGFILE] [-m MDPREFIX] [-f] [-r]",
+      "status": "available",
+      "command": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/python /home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/src/dji-firmware-tools/dji_imah_fwsig.py -u -i {input}"
+    },
+    "dji_xv4_fwcon.py": {
+      "name": "dji_xv4_fwcon.py",
+      "category": "decryptor",
+      "vendor": "DJI",
+      "description": "DJI decryptor (dji_xv4_fwcon.py)",
+      "path": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/src/dji-firmware-tools/dji_xv4_fwcon.py",
+      "version": "usage: dji_xv4_fwcon.py [-h] -p FWPKG [-m MDPREFIX] [-f] [-c] [-v]",
+      "status": "available",
+      "command": "/home/lin/Work/FirmwareWork/firmware-decrypt-web/.venv/bin/python /home/lin/Work/FirmwareWork/firmware-decrypt-web/tools/src/dji-firmware-tools/dji_xv4_fwcon.py -x -p {input}"
+    }
+  },
+  "python_libraries": {
+    "unblob": {
+      "available": true,
+      "version": "installed"
+    },
+    "hiktools": {
+      "available": true,
+      "version": "1.2.2"
+    },
+    "zcu": {
+      "available": true,
+      "version": "installed"
+    },
+    "draytek_arsenal": {
+      "available": true,
+      "version": "installed"
+    },
+    "cryptography": {
+      "available": true,
+      "version": "50.0.2"
+    },
+    "Crypto": {
+      "available": true,
+      "version": "4.8.0"
+    },
+    "elftools": {
+      "available": true,
+      "version": "0.33"
+    },
+    "magic": {
+      "available": true,
+      "version": "installed"
+    },
+    "pyzipper": {
+      "available": true,
+      "version": "0.4.0"
+    },
+    "lief": {
+      "available": true,
+      "version": "1.0.0-d05b3499b"
+    },
+    "lz4": {
+      "available": true,
+      "version": "4.4.5"
+    },
+    "zstandard": {
+      "available": true,
+      "version": "0.25.0"
+    },
+    "lzo": {
+      "available": true,
+      "version": "1.17"
+    },
+    "pysodium": {
+      "available": true,
+      "version": "installed"
+    },
+    "fastapi": {
+      "available": true,
+      "version": "0.168.4"
+    },
+    "uvicorn": {
+      "available": true,
+      "version": "0.58.0"
+    },
+    "sse_starlette": {
+      "available": true,
+      "version": "4.0.1"
+    }
+  },
+  "smoke_tests": {
+    "unblob_external_deps": {
+      "ok": true,
+      "available_deps": 15,
+      "missing_deps": 0
+    },
+    "dlink_shrs_roundtrip": {
+      "ok": true,
+      "detail": "AES-128-CBC SHRS verified"
+    },
+    "draytek_6216_chacha20": {
+      "ok": true,
+      "detail": "6216 TLV + ChaCha20 verified"
+    },
+    "hikvision_dav_xor16": {
+      "ok": true,
+      "detail": "XOR-16 SWKH verified"
+    },
+    "dahua_dh_zip_and_zipslip": {
+      "ok": true,
+      "detail": "DH->PK + Zip Slip blocked"
+    },
+    "qnap_pc1_roundtrip": {
+      "ok": true,
+      "detail": "QNAP PC1 cipher verified"
+    },
+    "tplink_conf_des_roundtrip": {
+      "ok": true,
+      "detail": "DES-ECB + zlib verified"
+    },
+    "buffalo_enc_roundtrip": {
+      "ok": true,
+      "detail": "buffalo-enc encrypt+decrypt verified"
+    }
+  }
+}
