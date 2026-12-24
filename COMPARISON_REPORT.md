@@ -86,7 +86,7 @@
 | **对标厂商解密** | **Xiaomi 小米**（`HDR1`/`HDR2`、UBI/FIT，AX1800/AX3600/Mi3G） | 支持（AX1800、AX3600） | `xiaomi_hdr` + `unblob` + `ubi_reader` + `dumpimage`；真实 Mi Router 3G UBI 实测解出 1,045 文件 / 163 ELF | **已覆盖** |
 | **对标厂商解密** | **ZyXEL**（USG/VPN 系列加密 ZIP、`.fwpkg`、OpenSSL AES） | 支持（USG/VPN 系列） | `zyxel_decrypt` + `zyxel_decrypter.py` + `zytrx`/`zyimage` + 公开口令字典 ZIP 破解 | **已覆盖** |
 | **对标厂商解密** | **TP-Link / Netgear / ASUS**（厂商头识别与解包） | V2.05 起支持 TP-Link、Netgear 等文件头识别 | 内置 `tplink_unpack`（+ `tplink-safeloader`/`mktplinkfw2`）、`netgear_chk`（保留外层 Netgear 厂商归属并链式解包 TRX）、`asus_trx`；三厂商真实样本均 100% 提取 | **已超越** |
-| **高价值扩展厂商** | **Hikvision 海康威视 `digicap.dav`**（`SWKH`/`HKWS`/`HK20`/`HK30`） | **明确不支持**（站点作者 2024-11-29 公开确认） | 内置 `hikvision_dav` + `hikvision_decrypt.py`（旋转 XOR-16 头解析 + 23 分区提取 + 递归解包）；真实 60.9 MB `digicap.dav` 实测解出 **275 文件 / 42 ARM64 ELF** | **已超越** |
+| **高价值扩展厂商** | **Hikvision 海康威视 `digicap.dav`**（`SWKH`/`HKWS`/`HK20`/`HK30`） | **明确不支持**（站点作者 2024-11-29 公开确认） | 内置 `hikvision_dav` + `hikvision_decrypt.py`（旋转 XOR-16 头解析 + 23 分区提取 + 递归解包）；真实 58.07 MB（60,888,844 字节）`digicap.dav` 实测解出 **275 文件 / 42 ARM64 ELF** | **已超越** |
 | **高价值扩展厂商** | **QNAP QTS（PC1 加密）** | 未支持 | 内置 `qnap_pc1` + `qnap_decrypt.py` + `unblob` 原生 QNAP 处理器 | **已超越** |
 | **高价值扩展厂商** | **Synology（`.pat`/`.spk`）、FortiOS（`.out`）、Unitree（`.upk` TEA）、DJI（`IM*H`/`xV4`）** | 未支持 | 已集成 `synology_pat`、`fortios_decrypt`、`unitree_upk`（`UniTEABag`）、`dji_firmware`、`openssl_salted` 5 个扩展插件与对应 CLI 工具 | **已超越** |
 | **配置加解密** | **路由器/光猫配置解密** | 宣称支持 100+ 型号（RouterPassView 体系：Linksys/Huawei/ZTE/TP-Link/Netgear/D-Link/ASUS/ZyXEL/Belkin/Thomson 等） | 已内置 8 个配置解密插件（`tplink_conf`、`zte_conf`/`zcu`、`huawei_conf`、`asus_cfg`、`hikvision_cfg`、`netgear_dlink_cfg`、`cisco_type7`、`generic_config`），实测 ZTE `F600W.bin` 秒级还原 XML；**但极老旧 ADSL 猫（Thomson/Edimax/Siemens/Comtrend 等数十款）细分规则尚未全部覆写** | **核心已覆盖；长尾老旧型号仍待补全** |
@@ -121,7 +121,7 @@
 | 11 | **`asus_rt_ac68u_trx`** (真实·ASUS `.trx`) | 7.00 MB | ASUS / Broadcom TRX (`HDR0`) | ARM (32-bit) LE | 0.00 / 5.88 / 8.00 (`compressed`) | 8 | **`decrypted`** (`asus_trx`) | 2 | 947 | 155 | 3.15 | 预期支持；本平台 3.15s 剥离 TRX 分区并递归提取 UBI + SquashFS |
 | 12 | **`draytek_vigor130_all`** (真实·DrayTek `.all`) | 5.34 MB | DrayTek / Legacy `.all` (`rDkmfaaryTedecz`) | MIPS (DrayOS RTOS) | 5.74 / 7.05 / 8.00 (`compressed`) | 4 | **`decrypted`** (`draytek_vigor`) | 0 | **759** | 0‡ | 6.51 | 目标站仅列新架构 Vigor 3910/2962；本平台同时覆盖新版 ChaCha20 与旧版 RTOS `.all` |
 | 13 | **`hikvision_ar336_dav`** (真实·海康 `digicap.dav`) | 58.07 MB | Hikvision / `digicap.dav` (`SWKH` 旋转 XOR) | ARM64 (AArch64) LE | 1.38 / 7.50 / 8.00 (`encrypted`) | 8 | **`decrypted`** (`hikvision_dav`) | 1 | **275** | **42** | 17.55 | **目标站明确不支持**；本平台解密 `0x434` 旋转 XOR 头、切分 23 分区并递归解出 ARM64 ELF |
-| — | **真实固件汇总（13 份）** | **156.08 MB** | **13/13 准确识别（100%）** | **13/13 准确识别（100%）** | 全量生成熵曲线 | **63 处** | **13/13 成功（100%）** | **18** | **15,573** | **2,239** | **84.31s** | **单样本均耗 6.49s；MCP 报告 13/13 生成成功** |
+| — | **真实固件汇总（13 份）** | **152.08 MB** | **13/13 准确识别（100%）** | **13/13 准确识别（100%）** | 全量生成熵曲线 | **63 处** | **13/13 成功（100%）** | **18** | **15,573** | **2,239** | **84.31s** | **单样本均耗 6.49s；MCP 报告 13/13 生成成功** |
 | S1 | *`synthetic_nand_swap`* (**合成回归夹具**) | 4.75 MB | Generic / NAND (`#IBU`/`!IBU`) | MIPS (32-bit LE) | 0.00 / 6.29 / 7.99 (`compressed`) | 6 | **`repaired`** (`nand_endian_swap`) | 2 | **1,045** | **163** | 1.48 | **目标站无自动修复**；修复后文件数（1,045）与 ELF 数（163）与样本 #2 完全 1:1 一致 |
 
 > **表注（诚实标注细节与待优化点）**：
@@ -139,7 +139,7 @@
 
 本次真实固件评测直接暴露并闭环修复了 **4 个仅靠合成单测难以发现的真实世界问题**，体现了真实语料回归的工程价值：
 
-1. **海康威视 `digicap.dav` 旋转异或偏移差异**：早期纯合成测试假设全文件简单循环异或 `key[i % 16]`；实测 60.9 MB 真实 `AR336_8-digicap.dav` 证实其 `SWKH` 仅对前 `hlen=0x434` 字节头部使用旋转索引 `key[(i + (i >> 4)) & 0xF]`，文件表自 `0x40` 起始、23 个内部成员载荷为原始未异或切片。修复后由 `1 文件 / 0 ELF` 跃升至 **`275 文件 / 42 ARM64 ELF`**。
+1. **海康威视 `digicap.dav` 旋转异或偏移差异**：早期纯合成测试假设全文件简单循环异或 `key[i % 16]`；实测 58.07 MB 真实 `AR336_8-digicap.dav` 证实其 `SWKH` 仅对前 `hlen=0x434` 字节头部使用旋转索引 `key[(i + (i >> 4)) & 0xF]`，文件表自 `0x40` 起始、23 个内部成员载荷为原始未异或切片。修复后由 `1 文件 / 0 ELF` 跃升至 **`275 文件 / 42 ARM64 ELF`**。
 2. **Buffalo `bgn\0` 双层 `start\0` 封装**：真实 `WZR-900DHP` 镜像在 `0x00` 有 20 字节 `bgn\0` 外壳、`0x14` 为 152 字节元数据标签、真正 8.38 MB 加密载荷位于 **`0xc8`**。增加 `start\0` 偏移扫描与 `asus_trx` 链式衔接后，由解包失败跃升至 **`1,095 文件 / 173 ARM ELF`**（耗时仅 3.69s）。
 3. **Netgear `.chk` 链式解包厂商归属覆盖**：`netgear_chk` 剥离 58 字节头部后移交 `asus_trx`，原逻辑将 `detected_vendor` 覆盖为 `ASUS`。修复后正确保留外层厂商 `Netgear` 并完整记录 `netgear_chk -> asus_trx` 调用链。
 4. **DrayTek 旧版工具 Python 2 兼容性**：原生 `draytools.py` 为 Python 2 语法导致在 Python 3.12 下静默失败；引入 `draytek-arsenal` 升级 `draytek_decrypt.py` 后，真实 `Vigor130` `.all` 成功解出 **759 个文件**。
