@@ -1,0 +1,1866 @@
+{
+  "generated_at": "2026-12-24T12:38:36Z",
+  "base_url": "http://127.0.0.1:8000",
+  "health": {
+    "status": "ok",
+    "version": "1.0.0",
+    "uptime_seconds": 72.4,
+    "tools_available": 71,
+    "tools_total": 71,
+    "tasks_total": 14
+  },
+  "capabilities_summary": {
+    "pre_decryptors": 4,
+    "decryptors": 15,
+    "config_decryptors": 8,
+    "extractors": 30
+  },
+  "firmware_results": [
+    {
+      "id": "openwrt_carambola2",
+      "name": "OpenWrt 23.05.5 (8devices Carambola2)",
+      "category": "plaintext_squashfs_uimage",
+      "corpus_type": "real",
+      "vendor_expected": "OpenWrt",
+      "format_expected": "U-Boot legacy uImage (MIPS LZMA) + SquashFS v4",
+      "filename": "openwrt_carambola2_squashfs.bin",
+      "size": 6095166,
+      "md5": "8aaf012490df1a275673150f82f59402",
+      "sha256": "08c9eb2d6998fd6faf9ee0b1e9415d2aca20d00c2236e99c51bb0a9dff2056fc",
+      "task_id": "tsk_20261224_123657_9ad3f5fe",
+      "status": "completed",
+      "stage": "completed",
+      "detected_vendor": "OpenWrt",
+      "detected_format": "SquashFS Filesystem (LE hsqs)",
+      "detected_arch": "MIPS (32-bit BE)",
+      "architectures": [
+        {
+          "arch": "MIPS (32-bit BE)",
+          "count": 159
+        }
+      ],
+      "decryption_status": "not_encrypted",
+      "decryptor_used": null,
+      "decryption_summary": "Firmware container is unencrypted or uses standard compression; unpacked directly.",
+      "has_decrypted_output": false,
+      "has_extracted_files": true,
+      "filesystem_count": 1,
+      "extracted_files_count": 1051,
+      "extracted_dirs_count": 121,
+      "extracted_size": 37275698,
+      "elf_count": 159,
+      "duration_ms": 4323,
+      "wall_time_ms": 5233,
+      "entropy_summary": {
+        "min": 1.9744,
+        "max": 7.9941,
+        "mean": 7.9444,
+        "overall_class": "encrypted",
+        "sample_count": 256
+      },
+      "signature_hits": [
+        {
+          "offset_hex": "0x0",
+          "name": "U-Boot Legacy uImage",
+          "vendor": "Generic / U-Boot",
+          "category": "kernel",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x240000",
+          "name": "SquashFS Filesystem (LE hsqs)",
+          "vendor": "Generic / Linux",
+          "category": "filesystem",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x240060",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x266978",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x26cb74",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        }
+      ],
+      "signature_hits_total": 5,
+      "pipeline_steps": [
+        {
+          "stage": "hashing",
+          "plugin_id": "hash_engine",
+          "status": "success",
+          "summary": "Computed MD5 and SHA-256 (6,095,166 bytes)",
+          "duration_ms": 18
+        },
+        {
+          "stage": "static_analysis",
+          "plugin_id": "signature_entropy",
+          "status": "success",
+          "summary": "Detected OpenWrt / SquashFS Filesystem (LE hsqs) (5 signature hit(s), mean entropy 7.94)",
+          "duration_ms": 535
+        },
+        {
+          "stage": "extract",
+          "plugin_id": "recursive_extractor",
+          "status": "success",
+          "summary": "Extractors used: unblob; filesystems detected: 1; security blocks: 0",
+          "duration_ms": 3613
+        },
+        {
+          "stage": "indexing",
+          "plugin_id": "file_elf_indexer",
+          "status": "success",
+          "summary": "Indexed 1,051 files (159 ELFs, primary arch: MIPS (32-bit BE))",
+          "duration_ms": 115
+        }
+      ],
+      "key_logs": [
+        "[hashing] File 'openwrt_carambola2_squashfs.bin' (6,095,166 bytes) | MD5=8aaf012490df1a275673150f82f59402 | SHA256=08c9eb2d6998fd6f...",
+        "[static_analysis] Entropy mean=7.94 max=7.99 (encrypted); detected vendor='OpenWrt', format='SquashFS Filesystem (LE hsqs)', 5 signature hit(s)",
+        "[extract] [extract] Running unblob (depth_limit=3) on openwrt_carambola2_squashfs.bin",
+        "[extract] [extract] unblob extracted 1254 file(s) from openwrt_carambola2_squashfs.bin",
+        "[indexing] Indexed 1,051 file(s), 121 dir(s), 159 ELF binary(ies); primary arch=MIPS (32-bit BE)",
+        "[completed] Analysis completed in 4.32s (status=not_encrypted)"
+      ],
+      "mcp_report_ok": true,
+      "error_message": null
+    },
+    {
+      "id": "xiaomi_mi3g_ubi",
+      "name": "Xiaomi Mi Router 3G (OpenWrt UBI RootFS)",
+      "category": "ubi_image",
+      "corpus_type": "real",
+      "vendor_expected": "Xiaomi",
+      "format_expected": "UBI# (UBI / SquashFS-in-UBI, MIPS)",
+      "filename": "xiaomi_mi3g_ubi.bin",
+      "size": 4980736,
+      "md5": "26ee9582340c5418ca5646b53fb99831",
+      "sha256": "a01fd3f096225b747a046775b36d9f8fbc0251bdfadbe8937a88cd5640808b7b",
+      "task_id": "tsk_20261224_123702_498a9596",
+      "status": "completed",
+      "stage": "completed",
+      "detected_vendor": "Xiaomi",
+      "detected_format": "UBI Erase Counter Header (UBI#)",
+      "detected_arch": "MIPS (32-bit LE)",
+      "architectures": [
+        {
+          "arch": "MIPS (32-bit LE)",
+          "count": 163
+        }
+      ],
+      "decryption_status": "not_encrypted",
+      "decryptor_used": null,
+      "decryption_summary": "Firmware container is unencrypted or uses standard compression; unpacked directly.",
+      "has_decrypted_output": false,
+      "has_extracted_files": true,
+      "filesystem_count": 2,
+      "extracted_files_count": 1045,
+      "extracted_dirs_count": 121,
+      "extracted_size": 19061552,
+      "elf_count": 163,
+      "duration_ms": 1443,
+      "wall_time_ms": 2183,
+      "entropy_summary": {
+        "min": 0.0,
+        "max": 7.9921,
+        "mean": 6.2927,
+        "overall_class": "compressed",
+        "sample_count": 256
+      },
+      "signature_hits": [
+        {
+          "offset_hex": "0x0",
+          "name": "UBI Erase Counter Header (UBI#)",
+          "vendor": "Generic / Linux MTD",
+          "category": "filesystem",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x20000",
+          "name": "UBI Erase Counter Header (UBI#)",
+          "vendor": "Generic / Linux MTD",
+          "category": "filesystem",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x40000",
+          "name": "UBI Erase Counter Header (UBI#)",
+          "vendor": "Generic / Linux MTD",
+          "category": "filesystem",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x41000",
+          "name": "SquashFS Filesystem (LE hsqs)",
+          "vendor": "Generic / Linux",
+          "category": "filesystem",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x41060",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x68dfc",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x6ef40",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        }
+      ],
+      "signature_hits_total": 7,
+      "pipeline_steps": [
+        {
+          "stage": "hashing",
+          "plugin_id": "hash_engine",
+          "status": "success",
+          "summary": "Computed MD5 and SHA-256 (4,980,736 bytes)",
+          "duration_ms": 16
+        },
+        {
+          "stage": "static_analysis",
+          "plugin_id": "signature_entropy",
+          "status": "success",
+          "summary": "Detected Xiaomi / UBI Erase Counter Header (UBI#) (7 signature hit(s), mean entropy 6.29)",
+          "duration_ms": 437
+        },
+        {
+          "stage": "extract",
+          "plugin_id": "recursive_extractor",
+          "status": "success",
+          "summary": "Extractors used: ubi_reader, sasquatch; filesystems detected: 2; security blocks: 14",
+          "duration_ms": 808
+        },
+        {
+          "stage": "indexing",
+          "plugin_id": "file_elf_indexer",
+          "status": "success",
+          "summary": "Indexed 1,045 files (163 ELFs, primary arch: MIPS (32-bit LE))",
+          "duration_ms": 131
+        }
+      ],
+      "key_logs": [
+        "[hashing] File 'xiaomi_mi3g_ubi.bin' (4,980,736 bytes) | MD5=26ee9582340c5418ca5646b53fb99831 | SHA256=a01fd3f096225b74...",
+        "[static_analysis] Entropy mean=6.29 max=7.99 (compressed); detected vendor='Xiaomi', format='UBI Erase Counter Header (UBI#)', 7 signature hit(s)",
+        "[extract] [extract] ubireader_extract_images extracted 2 file(s) from UBI xiaomi_mi3g_ubi.bin",
+        "[extract] [extract] Depth 2: found 1 nested container(s) to inspect",
+        "[extract] [extract] sasquatch extracted 1245 file(s) from SquashFS img-1727094886_vol-rootfs.ubifs",
+        "[indexing] Indexed 1,045 file(s), 121 dir(s), 163 ELF binary(ies); primary arch=MIPS (32-bit LE)",
+        "[completed] Analysis completed in 1.44s (status=not_encrypted)"
+      ],
+      "mcp_report_ok": true,
+      "error_message": null
+    },
+    {
+      "id": "openwrt_e8450_fit",
+      "name": "Linksys E8450 (OpenWrt FIT .itb + UBI)",
+      "category": "fit_ubi_image",
+      "corpus_type": "real",
+      "vendor_expected": "OpenWrt / Linksys",
+      "format_expected": "Flattened Image Tree (FDT 0xD00DFEED .itb) + ARM64 Kernel + SquashFS",
+      "filename": "openwrt_linksys_e8450_fit.itb",
+      "size": 9908531,
+      "md5": "374fc1d1869fcfcd213dfaaeb0868c93",
+      "sha256": "378e5642b590242330ce6cd99157077ec21a9acfe38789a1e4c1d07376d723fc",
+      "task_id": "tsk_20261224_123704_6bb26448",
+      "status": "completed",
+      "stage": "completed",
+      "detected_vendor": "OpenWrt",
+      "detected_format": "SquashFS Filesystem (LE hsqs)",
+      "detected_arch": "ARM64 (AArch64) (64-bit LE)",
+      "architectures": [
+        {
+          "arch": "ARM64 (AArch64) (64-bit LE)",
+          "count": 157
+        }
+      ],
+      "decryption_status": "not_encrypted",
+      "decryptor_used": null,
+      "decryption_summary": "Firmware container is unencrypted or uses standard compression; unpacked directly.",
+      "has_decrypted_output": false,
+      "has_extracted_files": true,
+      "filesystem_count": 1,
+      "extracted_files_count": 1059,
+      "extracted_dirs_count": 125,
+      "extracted_size": 45709418,
+      "elf_count": 157,
+      "duration_ms": 5648,
+      "wall_time_ms": 6344,
+      "entropy_summary": {
+        "min": 5.1291,
+        "max": 7.9964,
+        "mean": 7.9623,
+        "overall_class": "encrypted",
+        "sample_count": 256
+      },
+      "signature_hits": [
+        {
+          "offset_hex": "0x0",
+          "name": "Flattened Device Tree / FIT Image (FDT)",
+          "vendor": "Generic / U-Boot FIT",
+          "category": "kernel",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x4ec000",
+          "name": "Flattened Device Tree / FIT Image (FDT)",
+          "vendor": "Generic / U-Boot FIT",
+          "category": "kernel",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x4f4000",
+          "name": "SquashFS Filesystem (LE hsqs)",
+          "vendor": "Generic / Linux",
+          "category": "filesystem",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x4f4060",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x51140c",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x52305c",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        }
+      ],
+      "signature_hits_total": 6,
+      "pipeline_steps": [
+        {
+          "stage": "hashing",
+          "plugin_id": "hash_engine",
+          "status": "success",
+          "summary": "Computed MD5 and SHA-256 (9,908,531 bytes)",
+          "duration_ms": 24
+        },
+        {
+          "stage": "static_analysis",
+          "plugin_id": "signature_entropy",
+          "status": "success",
+          "summary": "Detected OpenWrt / SquashFS Filesystem (LE hsqs) (6 signature hit(s), mean entropy 7.96)",
+          "duration_ms": 857
+        },
+        {
+          "stage": "extract",
+          "plugin_id": "recursive_extractor",
+          "status": "success",
+          "summary": "Extractors used: unblob; filesystems detected: 1; security blocks: 0",
+          "duration_ms": 4604
+        },
+        {
+          "stage": "indexing",
+          "plugin_id": "file_elf_indexer",
+          "status": "success",
+          "summary": "Indexed 1,059 files (157 ELFs, primary arch: ARM64 (AArch64) (64-bit LE))",
+          "duration_ms": 123
+        }
+      ],
+      "key_logs": [
+        "[hashing] File 'openwrt_linksys_e8450_fit.itb' (9,908,531 bytes) | MD5=374fc1d1869fcfcd213dfaaeb0868c93 | SHA256=378e5642b5902423...",
+        "[static_analysis] Entropy mean=7.96 max=8.00 (encrypted); detected vendor='OpenWrt', format='SquashFS Filesystem (LE hsqs)', 6 signature hit(s)",
+        "[extract] [extract] Running unblob (depth_limit=3) on openwrt_linksys_e8450_fit.itb",
+        "[extract] [extract] unblob extracted 1260 file(s) from openwrt_linksys_e8450_fit.itb",
+        "[extract] [extract] Depth 2: found 1 nested container(s) to inspect",
+        "[extract] [extract] Running unblob (depth_limit=2) on 0-4096.unknown",
+        "[extract] [extract] Running binwalk fallback on 0-4096.unknown",
+        "[indexing] Indexed 1,059 file(s), 125 dir(s), 157 ELF binary(ies); primary arch=ARM64 (AArch64) (64-bit LE)",
+        "[completed] Analysis completed in 5.65s (status=not_encrypted)"
+      ],
+      "mcp_report_ok": true,
+      "error_message": null
+    },
+    {
+      "id": "dlink_dir882_shrs",
+      "name": "D-Link DIR-882 Rev A (v1.20B06, Official Stock)",
+      "category": "dlink_encrypted_shrs",
+      "corpus_type": "real",
+      "vendor_expected": "D-Link",
+      "format_expected": "D-Link SHRS (AES-128-CBC encrypted)",
+      "filename": "dlink_dir882_shrs.bin",
+      "size": 13759047,
+      "md5": "89a80526d68842531fe29170cbd596c3",
+      "sha256": "c4fc2727836d3434e88d07645c25a292012326f088d335840cafe37e9fcfe0c2",
+      "task_id": "tsk_20261224_123711_c04cb375",
+      "status": "completed",
+      "stage": "completed",
+      "detected_vendor": "D-Link",
+      "detected_format": "D-Link SHRS Decrypted Firmware",
+      "detected_arch": "MIPS (32-bit LE)",
+      "architectures": [
+        {
+          "arch": "MIPS (32-bit LE)",
+          "count": 408
+        }
+      ],
+      "decryption_status": "decrypted",
+      "decryptor_used": "dlink_decrypt",
+      "decryption_summary": "Decrypted D-Link SHRS AES-128-CBC container (13,752,736 bytes).",
+      "has_decrypted_output": true,
+      "has_extracted_files": true,
+      "filesystem_count": 2,
+      "extracted_files_count": 2770,
+      "extracted_dirs_count": 298,
+      "extracted_size": 182082788,
+      "elf_count": 408,
+      "duration_ms": 11133,
+      "wall_time_ms": 11613,
+      "entropy_summary": {
+        "min": 7.9864,
+        "max": 7.9973,
+        "mean": 7.9965,
+        "overall_class": "encrypted",
+        "sample_count": 256
+      },
+      "signature_hits": [
+        {
+          "offset_hex": "0x0",
+          "name": "D-Link SHRS Encrypted Firmware",
+          "vendor": "D-Link",
+          "category": "encrypted_container",
+          "confidence": "high"
+        }
+      ],
+      "signature_hits_total": 1,
+      "pipeline_steps": [
+        {
+          "stage": "hashing",
+          "plugin_id": "hash_engine",
+          "status": "success",
+          "summary": "Computed MD5 and SHA-256 (13,759,047 bytes)",
+          "duration_ms": 37
+        },
+        {
+          "stage": "static_analysis",
+          "plugin_id": "signature_entropy",
+          "status": "success",
+          "summary": "Detected D-Link / D-Link SHRS Encrypted Firmware (1 signature hit(s), mean entropy 8.00)",
+          "duration_ms": 1186
+        },
+        {
+          "stage": "decrypt",
+          "plugin_id": "dlink_decrypt",
+          "status": "success",
+          "summary": "Decrypted D-Link SHRS AES-128-CBC container (13,752,736 bytes).",
+          "duration_ms": 48
+        },
+        {
+          "stage": "extract",
+          "plugin_id": "recursive_extractor",
+          "status": "success",
+          "summary": "Extractors used: unblob; filesystems detected: 2; security blocks: 0",
+          "duration_ms": 9354
+        },
+        {
+          "stage": "indexing",
+          "plugin_id": "file_elf_indexer",
+          "status": "success",
+          "summary": "Indexed 2,770 files (408 ELFs, primary arch: MIPS (32-bit LE))",
+          "duration_ms": 336
+        }
+      ],
+      "key_logs": [
+        "[hashing] File 'dlink_dir882_shrs.bin' (13,759,047 bytes) | MD5=89a80526d68842531fe29170cbd596c3 | SHA256=c4fc2727836d3434...",
+        "[static_analysis] Entropy mean=8.00 max=8.00 (encrypted); detected vendor='D-Link', format='D-Link SHRS Encrypted Firmware', 1 signature hit(s)",
+        "[decrypt] Trying decryptor 'D-Link SHRS / encrpted_img Decryptor' (confidence score=98)",
+        "[decrypt] [dlink_decrypt] Decrypted SHRS AES-128-CBC payload (13,752,736 bytes) using key #1",
+        "[extract] [extract] Running unblob (depth_limit=3) on dlink_dir882_shrs.shrs_decrypted.bin",
+        "[extract] [extract] unblob extracted 1545 file(s) from dlink_dir882_shrs.shrs_decrypted.bin",
+        "[extract] [extract] Depth 2: found 1 nested container(s) to inspect",
+        "[extract] [extract] Running unblob (depth_limit=2) on lzma.uncompressed",
+        "[extract] [extract] unblob extracted 1537 file(s) from lzma.uncompressed",
+        "[indexing] Indexed 2,770 file(s), 298 dir(s), 408 ELF binary(ies); primary arch=MIPS (32-bit LE)",
+        "[completed] Analysis completed in 11.13s (status=decrypted)"
+      ],
+      "mcp_report_ok": true,
+      "error_message": null
+    },
+    {
+      "id": "dlink_dir822_revc",
+      "name": "D-Link DIR-822 Rev C (v3.15B02, Official Stock)",
+      "category": "dlink_encrypted_encimg",
+      "corpus_type": "real",
+      "vendor_expected": "D-Link",
+      "format_expected": "D-Link DIR-822 Rev C encrypted image (high-entropy vendor wrapper)",
+      "filename": "dlink_dir822_revc.bin",
+      "size": 6869168,
+      "md5": "7121771c3e1706ba76fbf244023efad3",
+      "sha256": "13e0910456a6891eaf75f96d9b4980bb3f5cf2d4820bc903560c39a4581e5a6e",
+      "task_id": "tsk_20261224_123723_3d392960",
+      "status": "completed",
+      "stage": "completed",
+      "detected_vendor": "D-Link",
+      "detected_format": "Raw Binary / Unknown Container",
+      "detected_arch": "MIPS (32-bit BE)",
+      "architectures": [
+        {
+          "arch": "MIPS (32-bit BE)",
+          "count": 88
+        }
+      ],
+      "decryption_status": "not_encrypted",
+      "decryptor_used": null,
+      "decryption_summary": "Firmware container is unencrypted or uses standard compression; unpacked directly.",
+      "has_decrypted_output": false,
+      "has_extracted_files": true,
+      "filesystem_count": 1,
+      "extracted_files_count": 2038,
+      "extracted_dirs_count": 112,
+      "extracted_size": 34999450,
+      "elf_count": 88,
+      "duration_ms": 5285,
+      "wall_time_ms": 6262,
+      "entropy_summary": {
+        "min": 7.9914,
+        "max": 7.9951,
+        "mean": 7.9931,
+        "overall_class": "encrypted",
+        "sample_count": 256
+      },
+      "signature_hits": [],
+      "signature_hits_total": 0,
+      "pipeline_steps": [
+        {
+          "stage": "hashing",
+          "plugin_id": "hash_engine",
+          "status": "success",
+          "summary": "Computed MD5 and SHA-256 (6,869,168 bytes)",
+          "duration_ms": 19
+        },
+        {
+          "stage": "static_analysis",
+          "plugin_id": "signature_entropy",
+          "status": "success",
+          "summary": "Detected D-Link / Raw Binary / Unknown Container (0 signature hit(s), mean entropy 7.99)",
+          "duration_ms": 613
+        },
+        {
+          "stage": "extract",
+          "plugin_id": "recursive_extractor",
+          "status": "success",
+          "summary": "Extractors used: unblob; filesystems detected: 1; security blocks: 0",
+          "duration_ms": 4437
+        },
+        {
+          "stage": "indexing",
+          "plugin_id": "file_elf_indexer",
+          "status": "success",
+          "summary": "Indexed 2,038 files (88 ELFs, primary arch: MIPS (32-bit BE))",
+          "duration_ms": 175
+        }
+      ],
+      "key_logs": [
+        "[hashing] File 'dlink_dir822_revc.bin' (6,869,168 bytes) | MD5=7121771c3e1706ba76fbf244023efad3 | SHA256=13e0910456a6891e...",
+        "[static_analysis] Entropy mean=7.99 max=8.00 (encrypted); detected vendor='D-Link', format='Raw Binary / Unknown Container', 0 signature hit(s)",
+        "[extract] [extract] Running unblob (depth_limit=3) on dlink_dir822_revc.bin",
+        "[extract] [extract] unblob extracted 2228 file(s) from dlink_dir822_revc.bin",
+        "[indexing] Indexed 2,038 file(s), 112 dir(s), 88 ELF binary(ies); primary arch=MIPS (32-bit BE)",
+        "[completed] Analysis completed in 5.29s (status=not_encrypted)"
+      ],
+      "mcp_report_ok": true,
+      "error_message": null
+    },
+    {
+      "id": "buffalo_wzr900dhp",
+      "name": "Buffalo WZR-900DHP (Encrypted Factory Image)",
+      "category": "buffalo_encrypted",
+      "corpus_type": "real",
+      "vendor_expected": "Buffalo",
+      "format_expected": "Buffalo buffalo-enc (bgn\\0 + start\\0 encrypted factory header)",
+      "filename": "buffalo_wzr900dhp_enc.bin",
+      "size": 8388892,
+      "md5": "cbf2f227fa4ceb74d159afd52ff89dfe",
+      "sha256": "09a9e16a73d76d966c9a6ba50211229ff676ae2a2b08a23062aed012079e029a",
+      "task_id": "tsk_20261224_123729_d04cd48c",
+      "status": "completed",
+      "stage": "completed",
+      "detected_vendor": "Buffalo",
+      "detected_format": "Buffalo Decrypted Firmware",
+      "detected_arch": "ARM (32-bit) LE",
+      "architectures": [
+        {
+          "arch": "ARM (32-bit) LE",
+          "count": 173
+        }
+      ],
+      "decryption_status": "decrypted",
+      "decryptor_used": "buffalo_decrypt -> asus_trx",
+      "decryption_summary": "Decrypted Buffalo encrypted firmware via buffalo-enc at offset 0xc8 (8,388,652 bytes) (extracted inner HDR0 TRX at +44B). | Parsed TRX HDR0 header (len=8,388,608, flags=0x00010000) and extracted 2 partition(s).",
+      "has_decrypted_output": true,
+      "has_extracted_files": true,
+      "filesystem_count": 2,
+      "extracted_files_count": 1095,
+      "extracted_dirs_count": 127,
+      "extracted_size": 26051747,
+      "elf_count": 173,
+      "duration_ms": 3695,
+      "wall_time_ms": 4317,
+      "entropy_summary": {
+        "min": 7.9926,
+        "max": 7.9955,
+        "mean": 7.9944,
+        "overall_class": "encrypted",
+        "sample_count": 256
+      },
+      "signature_hits": [
+        {
+          "offset_hex": "0x0",
+          "name": "Buffalo Encrypted Firmware (bgn)",
+          "vendor": "Buffalo",
+          "category": "encrypted_container",
+          "confidence": "high"
+        }
+      ],
+      "signature_hits_total": 1,
+      "pipeline_steps": [
+        {
+          "stage": "hashing",
+          "plugin_id": "hash_engine",
+          "status": "success",
+          "summary": "Computed MD5 and SHA-256 (8,388,892 bytes)",
+          "duration_ms": 21
+        },
+        {
+          "stage": "static_analysis",
+          "plugin_id": "signature_entropy",
+          "status": "success",
+          "summary": "Detected Buffalo / Buffalo Encrypted Firmware (bgn) (1 signature hit(s), mean entropy 7.99)",
+          "duration_ms": 739
+        },
+        {
+          "stage": "decrypt",
+          "plugin_id": "buffalo_decrypt",
+          "status": "success",
+          "summary": "Decrypted Buffalo encrypted firmware via buffalo-enc at offset 0xc8 (8,388,652 bytes) (extracted inner HDR0 TRX at +44B).",
+          "duration_ms": 464
+        },
+        {
+          "stage": "decrypt",
+          "plugin_id": "asus_trx",
+          "status": "success",
+          "summary": "Parsed TRX HDR0 header (len=8,388,608, flags=0x00010000) and extracted 2 partition(s).",
+          "duration_ms": 17
+        },
+        {
+          "stage": "extract",
+          "plugin_id": "recursive_extractor",
+          "status": "success",
+          "summary": "Extractors used: ubi_reader, 7z, sasquatch; filesystems detected: 2; security blocks: 14",
+          "duration_ms": 2162
+        },
+        {
+          "stage": "indexing",
+          "plugin_id": "file_elf_indexer",
+          "status": "success",
+          "summary": "Indexed 1,095 files (173 ELFs, primary arch: ARM (32-bit) LE)",
+          "duration_ms": 122
+        }
+      ],
+      "key_logs": [
+        "[hashing] File 'buffalo_wzr900dhp_enc.bin' (8,388,892 bytes) | MD5=cbf2f227fa4ceb74d159afd52ff89dfe | SHA256=09a9e16a73d76d96...",
+        "[static_analysis] Entropy mean=7.99 max=8.00 (encrypted); detected vendor='Buffalo', format='Buffalo Encrypted Firmware (bgn)', 1 signature hit(s)",
+        "[decrypt] Trying decryptor 'Buffalo AirStation Decryptor' (confidence score=95)",
+        "[decrypt] [buffalo_decrypt] buffalo-enc decrypted offset 0x14 -> 152 bytes",
+        "[decrypt] [buffalo_decrypt] buffalo-enc decrypted offset 0xc8 -> 8,388,652 bytes",
+        "[decrypt] [buffalo_decrypt] Found embedded HDR0 TRX at +44 bytes inside decrypted Buffalo payload",
+        "...",
+        "[extract] [extract] Running binwalk fallback on trx_part_0_0x1c.lzma",
+        "[extract] [extract] 7z extracted 1 file(s) from trx_part_0_0x1c.lzma",
+        "[extract] [extract] Depth 2: found 1 nested container(s) to inspect",
+        "[extract] [extract] sasquatch extracted 1297 file(s) from SquashFS img-1727094886_vol-rootfs.ubifs",
+        "[indexing] Indexed 1,095 file(s), 127 dir(s), 173 ELF binary(ies); primary arch=ARM (32-bit) LE",
+        "[completed] Analysis completed in 3.69s (status=decrypted)"
+      ],
+      "mcp_report_ok": true,
+      "error_message": null
+    },
+    {
+      "id": "dahua_ipc_hx1xxx",
+      "name": "Dahua IPC-HX1XXX-Eos (V2.420.0000.19.R, Official Stock)",
+      "category": "dahua_dh_zip",
+      "corpus_type": "real",
+      "vendor_expected": "Dahua",
+      "format_expected": "Dahua DH\\x03\\x04 pseudo-encrypted ZIP container",
+      "filename": "dahua_ipc_hx1xxx.bin",
+      "size": 11196438,
+      "md5": "0a28a3b5835b8185aa7d9c079a53d44e",
+      "sha256": "2b66fdc6bccd5a05f15e0a905885d1cb7670f0b4133cc6ebbebb63e6a0b2b1ec",
+      "task_id": "tsk_20261224_123733_d2b9b6c2",
+      "status": "completed",
+      "stage": "completed",
+      "detected_vendor": "Dahua",
+      "detected_format": "Repaired Dahua ZIP Firmware",
+      "detected_arch": "ARM (32-bit) LE",
+      "architectures": [
+        {
+          "arch": "ARM (32-bit) LE",
+          "count": 73
+        }
+      ],
+      "decryption_status": "repaired",
+      "decryptor_used": "dahua_dh_to_pk",
+      "decryption_summary": "Repaired Dahua DH\\x03\\x04 header to standard PK\\x03\\x04 ZIP magic.",
+      "has_decrypted_output": true,
+      "has_extracted_files": true,
+      "filesystem_count": 2,
+      "extracted_files_count": 674,
+      "extracted_dirs_count": 145,
+      "extracted_size": 48406777,
+      "elf_count": 73,
+      "duration_ms": 14037,
+      "wall_time_ms": 14475,
+      "entropy_summary": {
+        "min": 7.9603,
+        "max": 7.9967,
+        "mean": 7.9955,
+        "overall_class": "encrypted",
+        "sample_count": 256
+      },
+      "signature_hits": [
+        {
+          "offset_hex": "0x0",
+          "name": "Dahua Modified ZIP Header (DH\\x03\\x04)",
+          "vendor": "Dahua",
+          "category": "pseudo_encrypted",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x149",
+          "name": "ZIP Archive (PK\\x03\\x04)",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x5b0f",
+          "name": "ZIP Archive (PK\\x03\\x04)",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x1c0e5",
+          "name": "ZIP Archive (PK\\x03\\x04)",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x17067f",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x17f71d",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x18fb03",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        }
+      ],
+      "signature_hits_total": 7,
+      "pipeline_steps": [
+        {
+          "stage": "hashing",
+          "plugin_id": "hash_engine",
+          "status": "success",
+          "summary": "Computed MD5 and SHA-256 (11,196,438 bytes)",
+          "duration_ms": 28
+        },
+        {
+          "stage": "static_analysis",
+          "plugin_id": "signature_entropy",
+          "status": "success",
+          "summary": "Detected Dahua / Dahua Modified ZIP Header (DH\\x03\\x04) (7 signature hit(s), mean entropy 8.00)",
+          "duration_ms": 978
+        },
+        {
+          "stage": "pre_decrypt",
+          "plugin_id": "dahua_dh_to_pk",
+          "status": "success",
+          "summary": "Repaired Dahua DH\\x03\\x04 header to standard PK\\x03\\x04 ZIP magic.",
+          "duration_ms": 18
+        },
+        {
+          "stage": "extract",
+          "plugin_id": "recursive_extractor",
+          "status": "success",
+          "summary": "Extractors used: safe_zip, unblob; filesystems detected: 2; security blocks: 0",
+          "duration_ms": 12782
+        },
+        {
+          "stage": "indexing",
+          "plugin_id": "file_elf_indexer",
+          "status": "success",
+          "summary": "Indexed 674 files (73 ELFs, primary arch: ARM (32-bit) LE)",
+          "duration_ms": 80
+        }
+      ],
+      "key_logs": [
+        "[hashing] File 'dahua_ipc_hx1xxx.bin' (11,196,438 bytes) | MD5=0a28a3b5835b8185aa7d9c079a53d44e | SHA256=2b66fdc6bccd5a05...",
+        "[static_analysis] Entropy mean=8.00 max=8.00 (encrypted); detected vendor='Dahua', format='Dahua Modified ZIP Header (DH\\x03\\x04)', 7 signature hit(s)",
+        "[pre_decrypt] Applying pseudo-encryption repair: Dahua DH -> PK ZIP Header Repair",
+        "[pre_decrypt] [dahua_dh_to_pk] Replaced leading DH\\x03\\x04 -> PK\\x03\\x04 (EOCD repaired: False)",
+        "[extract] [extract] Safe ZIP extraction on dahua_ipc_hx1xxx.dahua_repaired.zip (depth=1)",
+        "[extract] [extract] safe_zip extracted 12 file(s), blocked 0 unsafe entry(ies)",
+        "...",
+        "[extract] [extract] Running unblob (depth_limit=1) on 0-7673.unknown",
+        "[extract] [extract] Running binwalk fallback on 0-7673.unknown",
+        "[extract] [extract] Safe ZIP extraction on ptzcfg.zip (depth=3)",
+        "[extract] [extract] safe_zip extracted 2 file(s), blocked 0 unsafe entry(ies)",
+        "[indexing] Indexed 674 file(s), 145 dir(s), 73 ELF binary(ies); primary arch=ARM (32-bit) LE",
+        "[completed] Analysis completed in 14.04s (status=repaired)"
+      ],
+      "mcp_report_ok": true,
+      "error_message": null
+    },
+    {
+      "id": "hiwifi_hc5861_xor",
+      "name": "HiWiFi 极路由 HC5861 (Official Stock Sysupgrade)",
+      "category": "pseudo_encrypted_hiwifi_xor",
+      "corpus_type": "real",
+      "vendor_expected": "HiWiFi",
+      "format_expected": "Modded SquashFS (superblock fields XOR 0xFF)",
+      "filename": "hiwifi_hc5861_xor.bin",
+      "size": 13041668,
+      "md5": "46c8d400a50c250c080969ec8a217765",
+      "sha256": "9b49ed0a7b7b13b152b351f073ff06baca68ffc9f5f235ce2f9902f35fbadf37",
+      "task_id": "tsk_20261224_123748_cd28f35e",
+      "status": "completed",
+      "stage": "completed",
+      "detected_vendor": "HiWiFi (极路由)",
+      "detected_format": "Repaired HiWiFi SquashFS Firmware",
+      "detected_arch": "MIPS (32-bit LE)",
+      "architectures": [
+        {
+          "arch": "MIPS (32-bit LE)",
+          "count": 583
+        }
+      ],
+      "decryption_status": "repaired",
+      "decryptor_used": "hiwifi_squashfs_xor_ff",
+      "decryption_summary": "Repaired HiWiFi SquashFS XOR 0xFF (superblock_fields_xor_ff) at 0x170000.",
+      "has_decrypted_output": true,
+      "has_extracted_files": true,
+      "filesystem_count": 1,
+      "extracted_files_count": 2545,
+      "extracted_dirs_count": 302,
+      "extracted_size": 60309796,
+      "elf_count": 583,
+      "duration_ms": 5805,
+      "wall_time_ms": 6444,
+      "entropy_summary": {
+        "min": 0.0,
+        "max": 7.9971,
+        "mean": 7.7185,
+        "overall_class": "encrypted",
+        "sample_count": 256
+      },
+      "signature_hits": [
+        {
+          "offset_hex": "0x50000",
+          "name": "U-Boot Legacy uImage",
+          "vendor": "Generic / U-Boot",
+          "category": "kernel",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x170000",
+          "name": "HiWiFi SquashFS Superblock XOR 0xFF",
+          "vendor": "HiWiFi (极路由)",
+          "category": "pseudo_encrypted",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x17007e",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x18a192",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x1a0d72",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        }
+      ],
+      "signature_hits_total": 5,
+      "pipeline_steps": [
+        {
+          "stage": "hashing",
+          "plugin_id": "hash_engine",
+          "status": "success",
+          "summary": "Computed MD5 and SHA-256 (13,041,668 bytes)",
+          "duration_ms": 30
+        },
+        {
+          "stage": "static_analysis",
+          "plugin_id": "signature_entropy",
+          "status": "success",
+          "summary": "Detected HiWiFi (极路由) / HiWiFi SquashFS Superblock XOR 0xFF (5 signature hit(s), mean entropy 7.72)",
+          "duration_ms": 1107
+        },
+        {
+          "stage": "pre_decrypt",
+          "plugin_id": "hiwifi_squashfs_xor_ff",
+          "status": "success",
+          "summary": "Repaired HiWiFi SquashFS XOR 0xFF (superblock_fields_xor_ff) at 0x170000.",
+          "duration_ms": 21
+        },
+        {
+          "stage": "extract",
+          "plugin_id": "recursive_extractor",
+          "status": "success",
+          "summary": "Extractors used: unblob, 7z; filesystems detected: 1; security blocks: 0",
+          "duration_ms": 4204
+        },
+        {
+          "stage": "indexing",
+          "plugin_id": "file_elf_indexer",
+          "status": "success",
+          "summary": "Indexed 2,545 files (583 ELFs, primary arch: MIPS (32-bit LE))",
+          "duration_ms": 272
+        }
+      ],
+      "key_logs": [
+        "[hashing] File 'hiwifi_hc5861_xor.bin' (13,041,668 bytes) | MD5=46c8d400a50c250c080969ec8a217765 | SHA256=9b49ed0a7b7b13b1...",
+        "[static_analysis] Entropy mean=7.72 max=8.00 (encrypted); detected vendor='HiWiFi (极路由)', format='HiWiFi SquashFS Superblock XOR 0xFF', 5 signature hit(s)",
+        "[pre_decrypt] Applying pseudo-encryption repair: HiWiFi SquashFS XOR 0xFF Repair",
+        "[pre_decrypt] [hiwifi_squashfs_xor_ff] Repaired HiWiFi SquashFS superblock at 0x170000 (XOR 0xFF on 0x04-0x07, 0x14-0x15, 0x1C-0x1F)",
+        "[extract] [extract] Running unblob (depth_limit=3) on hiwifi_hc5861_xor.hiwifi_repaired.bin",
+        "[extract] [extract] unblob extracted 7 file(s) from hiwifi_hc5861_xor.hiwifi_repaired.bin",
+        "[extract] [extract] Depth 2: found 1 nested container(s) to inspect",
+        "[extract] [extract] Running unblob (depth_limit=2) on 1507328-12811450.squashfs_v4_le",
+        "[extract] [extract] Running binwalk fallback on 1507328-12811450.squashfs_v4_le",
+        "[extract] [extract] 7z extracted 2801 file(s) from 1507328-12811450.squashfs_v4_le",
+        "[indexing] Indexed 2,545 file(s), 302 dir(s), 583 ELF binary(ies); primary arch=MIPS (32-bit LE)",
+        "[completed] Analysis completed in 5.80s (status=repaired)"
+      ],
+      "mcp_report_ok": true,
+      "error_message": null
+    },
+    {
+      "id": "tplink_wr841n_v14",
+      "name": "TP-Link TL-WR841N V14 (US 0.9.1 4.19, Official Stock)",
+      "category": "tplink_stock",
+      "corpus_type": "real",
+      "vendor_expected": "TP-Link",
+      "format_expected": "TP-Link Firmware Header ver. 2.0 + LZMA Kernel + SquashFS",
+      "filename": "tplink_wr841n_v14.bin",
+      "size": 4063744,
+      "md5": "253c6479499566ef77bf93bb66444fa8",
+      "sha256": "b178d86eb714bed2fbce96daf9b2c22466db374c0caee94e897d0b6c59fcdd3d",
+      "task_id": "tsk_20261224_123754_b422cb42",
+      "status": "completed",
+      "stage": "completed",
+      "detected_vendor": "TP-Link",
+      "detected_format": "SquashFS Filesystem (LE hsqs)",
+      "detected_arch": "MIPS (32-bit LE)",
+      "architectures": [
+        {
+          "arch": "MIPS (32-bit LE)",
+          "count": 83
+        }
+      ],
+      "decryption_status": "not_encrypted",
+      "decryptor_used": null,
+      "decryption_summary": "Firmware container is unencrypted or uses standard compression; unpacked directly.",
+      "has_decrypted_output": false,
+      "has_extracted_files": true,
+      "filesystem_count": 1,
+      "extracted_files_count": 368,
+      "extracted_dirs_count": 49,
+      "extracted_size": 19896303,
+      "elf_count": 83,
+      "duration_ms": 2634,
+      "wall_time_ms": 3177,
+      "entropy_summary": {
+        "min": 0.0,
+        "max": 7.9912,
+        "mean": 7.9202,
+        "overall_class": "encrypted",
+        "sample_count": 256
+      },
+      "signature_hits": [
+        {
+          "offset_hex": "0x9a34",
+          "name": "U-Boot Legacy uImage",
+          "vendor": "Generic / U-Boot",
+          "category": "kernel",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x100200",
+          "name": "SquashFS Filesystem (LE hsqs)",
+          "vendor": "Generic / Linux",
+          "category": "filesystem",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x100260",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x111bfc",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x121c10",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        }
+      ],
+      "signature_hits_total": 5,
+      "pipeline_steps": [
+        {
+          "stage": "hashing",
+          "plugin_id": "hash_engine",
+          "status": "success",
+          "summary": "Computed MD5 and SHA-256 (4,063,744 bytes)",
+          "duration_ms": 13
+        },
+        {
+          "stage": "static_analysis",
+          "plugin_id": "signature_entropy",
+          "status": "success",
+          "summary": "Detected TP-Link / SquashFS Filesystem (LE hsqs) (5 signature hit(s), mean entropy 7.92)",
+          "duration_ms": 379
+        },
+        {
+          "stage": "extract",
+          "plugin_id": "recursive_extractor",
+          "status": "success",
+          "summary": "Extractors used: unblob; filesystems detected: 1; security blocks: 0",
+          "duration_ms": 2160
+        },
+        {
+          "stage": "indexing",
+          "plugin_id": "file_elf_indexer",
+          "status": "success",
+          "summary": "Indexed 368 files (83 ELFs, primary arch: MIPS (32-bit LE))",
+          "duration_ms": 44
+        }
+      ],
+      "key_logs": [
+        "[hashing] File 'tplink_wr841n_v14.bin' (4,063,744 bytes) | MD5=253c6479499566ef77bf93bb66444fa8 | SHA256=b178d86eb714bed2...",
+        "[static_analysis] Entropy mean=7.92 max=7.99 (encrypted); detected vendor='TP-Link', format='SquashFS Filesystem (LE hsqs)', 5 signature hit(s)",
+        "[extract] [extract] Running unblob (depth_limit=3) on tplink_wr841n_v14.bin",
+        "[extract] [extract] unblob extracted 427 file(s) from tplink_wr841n_v14.bin",
+        "[indexing] Indexed 368 file(s), 49 dir(s), 83 ELF binary(ies); primary arch=MIPS (32-bit LE)",
+        "[completed] Analysis completed in 2.63s (status=not_encrypted)"
+      ],
+      "mcp_report_ok": true,
+      "error_message": null
+    },
+    {
+      "id": "netgear_r7000_chk",
+      "name": "Netgear R7000 (.chk Factory Image)",
+      "category": "netgear_chk",
+      "corpus_type": "real",
+      "vendor_expected": "Netgear",
+      "format_expected": "Netgear CHK (*#$^) + TRX (HDR0) + SquashFS",
+      "filename": "netgear_r7000.chk",
+      "size": 7340090,
+      "md5": "a0484b50256c879ea6444c8e5877d195",
+      "sha256": "e117f5776cc90a99986a807f84fb14c4edb9094ba7481fdfcd7aa02cddb896ae",
+      "task_id": "tsk_20261224_123758_b30106b0",
+      "status": "completed",
+      "stage": "completed",
+      "detected_vendor": "Netgear",
+      "detected_format": "Netgear CHK Image",
+      "detected_arch": "ARM (32-bit) LE",
+      "architectures": [
+        {
+          "arch": "ARM (32-bit) LE",
+          "count": 155
+        }
+      ],
+      "decryption_status": "decrypted",
+      "decryptor_used": "netgear_chk -> asus_trx",
+      "decryption_summary": "Parsed Netgear CHK header (board 'U12H270T00_NETGEAR', 58B) and extracted inner .trx payload (7,340,032 bytes). | Parsed TRX HDR0 header (len=7,340,032, flags=0x00010000) and extracted 2 partition(s).",
+      "has_decrypted_output": true,
+      "has_extracted_files": true,
+      "filesystem_count": 2,
+      "extracted_files_count": 947,
+      "extracted_dirs_count": 123,
+      "extracted_size": 20921153,
+      "elf_count": 155,
+      "duration_ms": 3097,
+      "wall_time_ms": 4246,
+      "entropy_summary": {
+        "min": 0.0,
+        "max": 7.995,
+        "mean": 5.877,
+        "overall_class": "compressed",
+        "sample_count": 256
+      },
+      "signature_hits": [
+        {
+          "offset_hex": "0x0",
+          "name": "Netgear CHK Firmware Header",
+          "vendor": "Netgear",
+          "category": "vendor_container",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x3a",
+          "name": "Broadcom / ASUS TRX Header (HDR0)",
+          "vendor": "ASUS / Broadcom",
+          "category": "vendor_container",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x44103a",
+          "name": "SquashFS Filesystem (LE hsqs)",
+          "vendor": "Generic / Linux",
+          "category": "filesystem",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x4410a4",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x45c040",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x46e72c",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        }
+      ],
+      "signature_hits_total": 6,
+      "pipeline_steps": [
+        {
+          "stage": "hashing",
+          "plugin_id": "hash_engine",
+          "status": "success",
+          "summary": "Computed MD5 and SHA-256 (7,340,090 bytes)",
+          "duration_ms": 19
+        },
+        {
+          "stage": "static_analysis",
+          "plugin_id": "signature_entropy",
+          "status": "success",
+          "summary": "Detected Netgear / Netgear CHK Firmware Header (6 signature hit(s), mean entropy 5.88)",
+          "duration_ms": 613
+        },
+        {
+          "stage": "decrypt",
+          "plugin_id": "netgear_chk",
+          "status": "success",
+          "summary": "Parsed Netgear CHK header (board 'U12H270T00_NETGEAR', 58B) and extracted inner .trx payload (7,340,032 bytes).",
+          "duration_ms": 13
+        },
+        {
+          "stage": "decrypt",
+          "plugin_id": "asus_trx",
+          "status": "success",
+          "summary": "Parsed TRX HDR0 header (len=7,340,032, flags=0x00010000) and extracted 2 partition(s).",
+          "duration_ms": 24
+        },
+        {
+          "stage": "extract",
+          "plugin_id": "recursive_extractor",
+          "status": "success",
+          "summary": "Extractors used: 7z, ubi_reader, sasquatch; filesystems detected: 2; security blocks: 14",
+          "duration_ms": 2135
+        },
+        {
+          "stage": "indexing",
+          "plugin_id": "file_elf_indexer",
+          "status": "success",
+          "summary": "Indexed 947 files (155 ELFs, primary arch: ARM (32-bit) LE)",
+          "duration_ms": 116
+        }
+      ],
+      "key_logs": [
+        "[hashing] File 'netgear_r7000.chk' (7,340,090 bytes) | MD5=a0484b50256c879ea6444c8e5877d195 | SHA256=e117f5776cc90a99...",
+        "[static_analysis] Entropy mean=5.88 max=8.00 (compressed); detected vendor='Netgear', format='Netgear CHK Firmware Header', 6 signature hit(s)",
+        "[decrypt] Trying decryptor 'Netgear CHK Container Unpacker' (confidence score=98)",
+        "[decrypt] [netgear_chk] Stripped 58B Netgear CHK header (board='U12H270T00_NETGEAR', kernel=0, rootfs=7340032)",
+        "[decrypt] Trying decryptor 'ASUS / Broadcom TRX (HDR0) Unpacker' (confidence score=95)",
+        "[decrypt] [asus_trx] Extracted TRX partition #0 @ 0x1c (4,194,276 bytes -> trx_part_0_0x1c.lzma)",
+        "...",
+        "[extract] [extract] 7z extracted 1 file(s) from trx_part_0_0x1c.lzma",
+        "[extract] [extract] ubireader_extract_images extracted 2 file(s) from UBI trx_part_1_0x400000.bin",
+        "[extract] [extract] Depth 2: found 1 nested container(s) to inspect",
+        "[extract] [extract] sasquatch extracted 1143 file(s) from SquashFS img-1727094886_vol-rootfs.ubifs",
+        "[indexing] Indexed 947 file(s), 123 dir(s), 155 ELF binary(ies); primary arch=ARM (32-bit) LE",
+        "[completed] Analysis completed in 3.10s (status=decrypted)"
+      ],
+      "mcp_report_ok": true,
+      "error_message": null
+    },
+    {
+      "id": "asus_rt_ac68u_trx",
+      "name": "ASUS RT-AC68U (.trx Image)",
+      "category": "asus_trx",
+      "corpus_type": "real",
+      "vendor_expected": "ASUS",
+      "format_expected": "ASUS/Broadcom TRX (HDR0) + LZMA Kernel + SquashFS",
+      "filename": "asus_rt_ac68u.trx",
+      "size": 7340032,
+      "md5": "c46d35ccbce6f5b718b9dd89a4bc5e6d",
+      "sha256": "c103246dba60ac4b5f34570ee07e0f844b14fe9e49c6d4beb46c342b8d496593",
+      "task_id": "tsk_20261224_123802_18389805",
+      "status": "completed",
+      "stage": "completed",
+      "detected_vendor": "ASUS",
+      "detected_format": "ASUS / Broadcom TRX Firmware",
+      "detected_arch": "ARM (32-bit) LE",
+      "architectures": [
+        {
+          "arch": "ARM (32-bit) LE",
+          "count": 155
+        }
+      ],
+      "decryption_status": "decrypted",
+      "decryptor_used": "asus_trx",
+      "decryption_summary": "Parsed TRX HDR0 header (len=7,340,032, flags=0x00010000) and extracted 2 partition(s).",
+      "has_decrypted_output": true,
+      "has_extracted_files": true,
+      "filesystem_count": 2,
+      "extracted_files_count": 947,
+      "extracted_dirs_count": 123,
+      "extracted_size": 20920876,
+      "elf_count": 155,
+      "duration_ms": 3145,
+      "wall_time_ms": 4246,
+      "entropy_summary": {
+        "min": 0.0,
+        "max": 7.9951,
+        "mean": 5.8768,
+        "overall_class": "compressed",
+        "sample_count": 256
+      },
+      "signature_hits": [
+        {
+          "offset_hex": "0x0",
+          "name": "Broadcom / ASUS TRX Header (HDR0)",
+          "vendor": "ASUS / Broadcom",
+          "category": "vendor_container",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x400000",
+          "name": "UBI Erase Counter Header (UBI#)",
+          "vendor": "Generic / Linux MTD",
+          "category": "filesystem",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x420000",
+          "name": "UBI Erase Counter Header (UBI#)",
+          "vendor": "Generic / Linux MTD",
+          "category": "filesystem",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x440000",
+          "name": "UBI Erase Counter Header (UBI#)",
+          "vendor": "Generic / Linux MTD",
+          "category": "filesystem",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x441000",
+          "name": "SquashFS Filesystem (LE hsqs)",
+          "vendor": "Generic / Linux",
+          "category": "filesystem",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x44106a",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x45c006",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x46e6f2",
+          "name": "XZ Compressed Stream",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        }
+      ],
+      "signature_hits_total": 8,
+      "pipeline_steps": [
+        {
+          "stage": "hashing",
+          "plugin_id": "hash_engine",
+          "status": "success",
+          "summary": "Computed MD5 and SHA-256 (7,340,032 bytes)",
+          "duration_ms": 20
+        },
+        {
+          "stage": "static_analysis",
+          "plugin_id": "signature_entropy",
+          "status": "success",
+          "summary": "Detected ASUS / Broadcom / Broadcom / ASUS TRX Header (HDR0) (8 signature hit(s), mean entropy 5.88)",
+          "duration_ms": 616
+        },
+        {
+          "stage": "decrypt",
+          "plugin_id": "asus_trx",
+          "status": "success",
+          "summary": "Parsed TRX HDR0 header (len=7,340,032, flags=0x00010000) and extracted 2 partition(s).",
+          "duration_ms": 15
+        },
+        {
+          "stage": "extract",
+          "plugin_id": "recursive_extractor",
+          "status": "success",
+          "summary": "Extractors used: 7z, ubi_reader, sasquatch; filesystems detected: 2; security blocks: 14",
+          "duration_ms": 2290
+        },
+        {
+          "stage": "indexing",
+          "plugin_id": "file_elf_indexer",
+          "status": "success",
+          "summary": "Indexed 947 files (155 ELFs, primary arch: ARM (32-bit) LE)",
+          "duration_ms": 113
+        }
+      ],
+      "key_logs": [
+        "[hashing] File 'asus_rt_ac68u.trx' (7,340,032 bytes) | MD5=c46d35ccbce6f5b718b9dd89a4bc5e6d | SHA256=c103246dba60ac4b...",
+        "[static_analysis] Entropy mean=5.88 max=8.00 (compressed); detected vendor='ASUS / Broadcom', format='Broadcom / ASUS TRX Header (HDR0)', 8 signature hit(s)",
+        "[decrypt] Trying decryptor 'ASUS / Broadcom TRX (HDR0) Unpacker' (confidence score=95)",
+        "[decrypt] [asus_trx] Extracted TRX partition #0 @ 0x1c (4,194,276 bytes -> trx_part_0_0x1c.lzma)",
+        "[decrypt] [asus_trx] Extracted TRX partition #1 @ 0x400000 (3,145,728 bytes -> trx_part_1_0x400000.bin)",
+        "[extract] [extract] Running unblob (depth_limit=3) on trx_part_0_0x1c.lzma",
+        "...",
+        "[extract] [extract] 7z extracted 1 file(s) from trx_part_0_0x1c.lzma",
+        "[extract] [extract] ubireader_extract_images extracted 2 file(s) from UBI trx_part_1_0x400000.bin",
+        "[extract] [extract] Depth 2: found 1 nested container(s) to inspect",
+        "[extract] [extract] sasquatch extracted 1143 file(s) from SquashFS img-1727094886_vol-rootfs.ubifs",
+        "[indexing] Indexed 947 file(s), 123 dir(s), 155 ELF binary(ies); primary arch=ARM (32-bit) LE",
+        "[completed] Analysis completed in 3.15s (status=decrypted)"
+      ],
+      "mcp_report_ok": true,
+      "error_message": null
+    },
+    {
+      "id": "draytek_vigor130_all",
+      "name": "DrayTek Vigor 130 (v3.8.5.1 STD, Official Stock)",
+      "category": "draytek_legacy",
+      "corpus_type": "real",
+      "vendor_expected": "DrayTek",
+      "format_expected": "DrayTek Vigor .all (LZO/Rext DrayOS firmware)",
+      "filename": "draytek_vigor130.all",
+      "size": 5598332,
+      "md5": "cf7a3c9b4131da7019663f64e9b39d50",
+      "sha256": "baf11473ea9119c5ed9c5c050bcea6c952b69e86cba5d5d8656488f580078eb5",
+      "task_id": "tsk_20261224_123806_fa767c43",
+      "status": "completed",
+      "stage": "completed",
+      "detected_vendor": "DrayTek",
+      "detected_format": "DrayTek Unpacked Firmware",
+      "detected_arch": "MIPS",
+      "architectures": [],
+      "decryption_status": "decrypted",
+      "decryptor_used": "draytek_vigor",
+      "decryption_summary": "Decrypted/unpacked DrayTek Vigor firmware (747 file(s), primary rtos.bin 8,323,076 bytes).",
+      "has_decrypted_output": true,
+      "has_extracted_files": true,
+      "filesystem_count": 0,
+      "extracted_files_count": 759,
+      "extracted_dirs_count": 29,
+      "extracted_size": 26320378,
+      "elf_count": 0,
+      "duration_ms": 6514,
+      "wall_time_ms": 7243,
+      "entropy_summary": {
+        "min": 5.7363,
+        "max": 7.9989,
+        "mean": 7.049,
+        "overall_class": "compressed",
+        "sample_count": 256
+      },
+      "signature_hits": [
+        {
+          "offset_hex": "0x8",
+          "name": "DrayTek Legacy .all Header (rDkmfaaryTedecz)",
+          "vendor": "DrayTek",
+          "category": "vendor_container",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x23c1d7",
+          "name": "U-Boot Legacy uImage",
+          "vendor": "Generic / U-Boot",
+          "category": "kernel",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x244085",
+          "name": "U-Boot Legacy uImage",
+          "vendor": "Generic / U-Boot",
+          "category": "kernel",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x254c15",
+          "name": "U-Boot Legacy uImage",
+          "vendor": "Generic / U-Boot",
+          "category": "kernel",
+          "confidence": "high"
+        }
+      ],
+      "signature_hits_total": 4,
+      "pipeline_steps": [
+        {
+          "stage": "hashing",
+          "plugin_id": "hash_engine",
+          "status": "success",
+          "summary": "Computed MD5 and SHA-256 (5,598,332 bytes)",
+          "duration_ms": 16
+        },
+        {
+          "stage": "static_analysis",
+          "plugin_id": "signature_entropy",
+          "status": "success",
+          "summary": "Detected DrayTek / DrayTek Legacy .all Header (rDkmfaaryTedecz) (4 signature hit(s), mean entropy 7.05)",
+          "duration_ms": 538
+        },
+        {
+          "stage": "decrypt",
+          "plugin_id": "draytek_vigor",
+          "status": "success",
+          "summary": "Decrypted/unpacked DrayTek Vigor firmware (747 file(s), primary rtos.bin 8,323,076 bytes).",
+          "duration_ms": 735
+        },
+        {
+          "stage": "extract",
+          "plugin_id": "recursive_extractor",
+          "status": "success",
+          "summary": "Extractors used: unblob; filesystems detected: 0; security blocks: 0",
+          "duration_ms": 4968
+        },
+        {
+          "stage": "indexing",
+          "plugin_id": "file_elf_indexer",
+          "status": "success",
+          "summary": "Indexed 759 files (0 ELFs, primary arch: MIPS)",
+          "duration_ms": 68
+        }
+      ],
+      "key_logs": [
+        "[hashing] File 'draytek_vigor130.all' (5,598,332 bytes) | MD5=cf7a3c9b4131da7019663f64e9b39d50 | SHA256=baf11473ea9119c5...",
+        "[static_analysis] Entropy mean=7.05 max=8.00 (compressed); detected vendor='DrayTek', format='DrayTek Legacy .all Header (rDkmfaaryTedecz)', 4 signature hit(s)",
+        "[decrypt] Trying decryptor 'DrayTek Vigor Decryptor (ChaCha20 / Legacy)' (confidence score=95)",
+        "[decrypt] [draytek_vigor] draytek_decrypt unpacked 747 file(s), primary: rtos.bin (8,323,076B)",
+        "[extract] [extract] Running unblob (depth_limit=3) on rtos.bin",
+        "[extract] [extract] unblob extracted 9 file(s) from rtos.bin",
+        "...",
+        "[extract] [extract] Running unblob (depth_limit=2) on lzma.uncompressed",
+        "[extract] [extract] Running binwalk fallback on lzma.uncompressed",
+        "[extract] [extract] Running unblob (depth_limit=2) on lzma.uncompressed",
+        "[extract] [extract] Running binwalk fallback on lzma.uncompressed",
+        "[indexing] Indexed 759 file(s), 29 dir(s), 0 ELF binary(ies); primary arch=MIPS",
+        "[completed] Analysis completed in 6.51s (status=decrypted)"
+      ],
+      "mcp_report_ok": true,
+      "error_message": null
+    },
+    {
+      "id": "hikvision_ar336_dav",
+      "name": "Hikvision AR336_8 digicap.dav (Official Stock)",
+      "category": "hikvision_dav",
+      "corpus_type": "real",
+      "vendor_expected": "Hikvision",
+      "format_expected": "Hikvision digicap.dav (SWKH 16-byte XOR encrypted)",
+      "filename": "hikvision_ar336_digicap.dav",
+      "size": 60888844,
+      "md5": "2ddbac042e40e2524cd07368fc16fc1e",
+      "sha256": "e472d773ae31ce503536d34f7d19b388305579adc24f2156717627f0a03483ea",
+      "task_id": "tsk_20261224_123815_247a249e",
+      "status": "completed",
+      "stage": "completed",
+      "detected_vendor": "Hikvision",
+      "detected_format": "Hikvision digicap.dav (SWKH)",
+      "detected_arch": "ARM64 (AArch64) (64-bit LE)",
+      "architectures": [
+        {
+          "arch": "ARM64 (AArch64) (64-bit LE)",
+          "count": 42
+        }
+      ],
+      "decryption_status": "decrypted",
+      "decryptor_used": "hikvision_dav",
+      "decryption_summary": "Decrypted Hikvision digicap.dav (SWKH, rotated XOR-16 header 0..0x434) and unpacked 23 embedded file(s).",
+      "has_decrypted_output": true,
+      "has_extracted_files": true,
+      "filesystem_count": 1,
+      "extracted_files_count": 275,
+      "extracted_dirs_count": 89,
+      "extracted_size": 127843795,
+      "elf_count": 42,
+      "duration_ms": 17552,
+      "wall_time_ms": 20209,
+      "entropy_summary": {
+        "min": 1.3785,
+        "max": 7.9977,
+        "mean": 7.5008,
+        "overall_class": "encrypted",
+        "sample_count": 256
+      },
+      "signature_hits": [
+        {
+          "offset_hex": "0x0",
+          "name": "Hikvision XOR-Obfuscated Header (SWKH)",
+          "vendor": "Hikvision",
+          "category": "encrypted_container",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x834",
+          "name": "U-Boot Legacy uImage",
+          "vendor": "Generic / U-Boot",
+          "category": "kernel",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x839874",
+          "name": "Flattened Device Tree / FIT Image (FDT)",
+          "vendor": "Generic / U-Boot FIT",
+          "category": "kernel",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x8399b0",
+          "name": "Flattened Device Tree / FIT Image (FDT)",
+          "vendor": "Generic / U-Boot FIT",
+          "category": "kernel",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x83fb38",
+          "name": "Flattened Device Tree / FIT Image (FDT)",
+          "vendor": "Generic / U-Boot FIT",
+          "category": "kernel",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x84b974",
+          "name": "ZIP Archive (PK\\x03\\x04)",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x84b99d",
+          "name": "ZIP Archive (PK\\x03\\x04)",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x85d0ed",
+          "name": "ZIP Archive (PK\\x03\\x04)",
+          "vendor": "Generic",
+          "category": "archive",
+          "confidence": "high"
+        }
+      ],
+      "signature_hits_total": 8,
+      "pipeline_steps": [
+        {
+          "stage": "hashing",
+          "plugin_id": "hash_engine",
+          "status": "success",
+          "summary": "Computed MD5 and SHA-256 (60,888,844 bytes)",
+          "duration_ms": 119
+        },
+        {
+          "stage": "static_analysis",
+          "plugin_id": "signature_entropy",
+          "status": "success",
+          "summary": "Detected Hikvision / Hikvision XOR-Obfuscated Header (SWKH) (8 signature hit(s), mean entropy 7.50)",
+          "duration_ms": 1426
+        },
+        {
+          "stage": "decrypt",
+          "plugin_id": "hikvision_dav",
+          "status": "success",
+          "summary": "Decrypted Hikvision digicap.dav (SWKH, rotated XOR-16 header 0..0x434) and unpacked 23 embedded file(s).",
+          "duration_ms": 259
+        },
+        {
+          "stage": "extract",
+          "plugin_id": "recursive_extractor",
+          "status": "success",
+          "summary": "Extractors used: unblob, safe_zip, safe_tar; filesystems detected: 1; security blocks: 0",
+          "duration_ms": 15355
+        },
+        {
+          "stage": "indexing",
+          "plugin_id": "file_elf_indexer",
+          "status": "success",
+          "summary": "Indexed 275 files (42 ELFs, primary arch: ARM64 (AArch64) (64-bit LE))",
+          "duration_ms": 46
+        }
+      ],
+      "key_logs": [
+        "[hashing] File 'hikvision_ar336_digicap.dav' (60,888,844 bytes) | MD5=2ddbac042e40e2524cd07368fc16fc1e | SHA256=e472d773ae31ce50...",
+        "[static_analysis] Entropy mean=7.50 max=8.00 (encrypted); detected vendor='Hikvision', format='Hikvision XOR-Obfuscated Header (SWKH)', 8 signature hit(s)",
+        "[decrypt] Trying decryptor 'Hikvision digicap.dav Decryptor' (confidence score=98)",
+        "[decrypt] [hikvision_dav] Unpacked 'headEx' (1,024 bytes @ 0x434)",
+        "[decrypt] [hikvision_dav] Unpacked 'uImage' (8,665,920 bytes @ 0x834)",
+        "[decrypt] [hikvision_dav] Unpacked 'start.sh' (11,096 bytes @ 0x844374)",
+        "...",
+        "[extract] [extract] unblob extracted 74 file(s) from i18n.tar.lzma",
+        "[extract] [extract] Depth 2: found 1 nested container(s) to inspect",
+        "[extract] [extract] Safe TAR extraction on lzma.uncompressed (depth=2)",
+        "[extract] [extract] safe_tar extracted 72 file(s), blocked 0 unsafe entry(ies)",
+        "[indexing] Indexed 275 file(s), 89 dir(s), 42 ELF binary(ies); primary arch=ARM64 (AArch64) (64-bit LE)",
+        "[completed] Analysis completed in 17.55s (status=decrypted)"
+      ],
+      "mcp_report_ok": true,
+      "error_message": null
+    },
+    {
+      "id": "synthetic_nand_swap",
+      "name": "NAND 4-Byte Endian-Swapped UBI (Synthetic Regression Fixture)",
+      "category": "synthetic_nand_swap4",
+      "corpus_type": "synthetic",
+      "vendor_expected": "Generic / NAND (derived from Xiaomi Mi3G UBI)",
+      "format_expected": "4-byte swapped UBI (#IBU / !IBU -> UBI# / UBI!)",
+      "filename": "nand_swapped_xiaomi_mi3g.bin",
+      "size": 4980736,
+      "md5": "882c635a7c1cf81fc2f881ad7eda5bca",
+      "sha256": "6b9cfbbc3bfdb0c3671efecfc6a5f56df6ab5b1971137f770f36efe47e1e0270",
+      "task_id": "tsk_20261224_123834_5b136d91",
+      "status": "completed",
+      "stage": "completed",
+      "detected_vendor": "Generic / NAND",
+      "detected_format": "Repaired UBI NAND Image",
+      "detected_arch": "MIPS (32-bit LE)",
+      "architectures": [
+        {
+          "arch": "MIPS (32-bit LE)",
+          "count": 163
+        }
+      ],
+      "decryption_status": "repaired",
+      "decryptor_used": "nand_endian_swap",
+      "decryption_summary": "Reversed 4-byte word endianness across 1,245,184 words; restored 38 UBI# erase-counter headers.",
+      "has_decrypted_output": true,
+      "has_extracted_files": true,
+      "filesystem_count": 2,
+      "extracted_files_count": 1045,
+      "extracted_dirs_count": 121,
+      "extracted_size": 19061552,
+      "elf_count": 163,
+      "duration_ms": 1481,
+      "wall_time_ms": 2159,
+      "entropy_summary": {
+        "min": 0.0,
+        "max": 7.9921,
+        "mean": 6.2927,
+        "overall_class": "compressed",
+        "sample_count": 256
+      },
+      "signature_hits": [
+        {
+          "offset_hex": "0x0",
+          "name": "NAND 4-Byte Swapped UBI (#IBU)",
+          "vendor": "Generic / NAND",
+          "category": "pseudo_encrypted",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x800",
+          "name": "NAND 4-Byte Swapped UBI (!IBU)",
+          "vendor": "Generic / NAND",
+          "category": "pseudo_encrypted",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x20000",
+          "name": "NAND 4-Byte Swapped UBI (#IBU)",
+          "vendor": "Generic / NAND",
+          "category": "pseudo_encrypted",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x20800",
+          "name": "NAND 4-Byte Swapped UBI (!IBU)",
+          "vendor": "Generic / NAND",
+          "category": "pseudo_encrypted",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x40000",
+          "name": "NAND 4-Byte Swapped UBI (#IBU)",
+          "vendor": "Generic / NAND",
+          "category": "pseudo_encrypted",
+          "confidence": "high"
+        },
+        {
+          "offset_hex": "0x40800",
+          "name": "NAND 4-Byte Swapped UBI (!IBU)",
+          "vendor": "Generic / NAND",
+          "category": "pseudo_encrypted",
+          "confidence": "high"
+        }
+      ],
+      "signature_hits_total": 6,
+      "pipeline_steps": [
+        {
+          "stage": "hashing",
+          "plugin_id": "hash_engine",
+          "status": "success",
+          "summary": "Computed MD5 and SHA-256 (4,980,736 bytes)",
+          "duration_ms": 17
+        },
+        {
+          "stage": "static_analysis",
+          "plugin_id": "signature_entropy",
+          "status": "success",
+          "summary": "Detected Generic / NAND / NAND 4-Byte Swapped UBI (#IBU) (6 signature hit(s), mean entropy 6.29)",
+          "duration_ms": 440
+        },
+        {
+          "stage": "pre_decrypt",
+          "plugin_id": "nand_endian_swap",
+          "status": "success",
+          "summary": "Reversed 4-byte word endianness across 1,245,184 words; restored 38 UBI# erase-counter headers.",
+          "duration_ms": 25
+        },
+        {
+          "stage": "extract",
+          "plugin_id": "recursive_extractor",
+          "status": "success",
+          "summary": "Extractors used: ubi_reader, sasquatch; filesystems detected: 2; security blocks: 14",
+          "duration_ms": 768
+        },
+        {
+          "stage": "indexing",
+          "plugin_id": "file_elf_indexer",
+          "status": "success",
+          "summary": "Indexed 1,045 files (163 ELFs, primary arch: MIPS (32-bit LE))",
+          "duration_ms": 137
+        }
+      ],
+      "key_logs": [
+        "[hashing] File 'nand_swapped_xiaomi_mi3g.bin' (4,980,736 bytes) | MD5=882c635a7c1cf81fc2f881ad7eda5bca | SHA256=6b9cfbbc3bfdb0c3...",
+        "[static_analysis] Entropy mean=6.29 max=7.99 (compressed); detected vendor='Generic / NAND', format='NAND 4-Byte Swapped UBI (#IBU)', 6 signature hit(s)",
+        "[pre_decrypt] Applying pseudo-encryption repair: NAND 4-Byte Endian Swap",
+        "[pre_decrypt] [nand_endian_swap] Swapped 1,245,184 4-byte words -> restored 38 UBI# headers",
+        "[extract] [extract] ubireader_extract_images extracted 2 file(s) from UBI nand_swapped_xiaomi_mi3g.nand_swapped.bin",
+        "[extract] [extract] Depth 2: found 1 nested container(s) to inspect",
+        "[extract] [extract] sasquatch extracted 1245 file(s) from SquashFS img-1727094886_vol-rootfs.ubifs",
+        "[indexing] Indexed 1,045 file(s), 121 dir(s), 163 ELF binary(ies); primary arch=MIPS (32-bit LE)",
+        "[completed] Analysis completed in 1.48s (status=repaired)"
+      ],
+      "mcp_report_ok": true,
+      "error_message": null
+    }
+  ],
+  "config_results": [
+    {
+      "id": "zte_f600w_config",
+      "name": "ZTE F600W Router Config Backup (Real Sample)",
+      "category": "router_config_zte",
+      "corpus_type": "real",
+      "filename": "zte_f600w_config.bin",
+      "size": 16619,
+      "md5": "a6ac0e5e04f705b54747c30f80dfd4ba",
+      "sha256": "25edb9ba019dff9b4713d9843028949c852dcdf0dff234d184068a9eaac871f5",
+      "config_id": "cfg_20261224_123834_32d3de88",
+      "success": true,
+      "vendor": "ZTE",
+      "format": "ZTE config.bin (Type 1 Chunked Zlib)",
+      "plugin_id": "zte_conf",
+      "plugin_name": "ZTE Router / ONT Config Decryptor",
+      "confidence": "high",
+      "output_size": 65536,
+      "is_text": true,
+      "plaintext_preview": "<DB>\n<Tbl name=\"DBBase\" RowCount=\"1\">\n<Row No=\"0\">\n<DM name=\"IFInfo\" val=\"0101020002000000020A44010000404F0000\"/>\n</Row>\n</Tbl>\n<Tbl name=\"WAND\" RowCount=\"2\">\n<Row No=\"0\">\n<DM name=\"ViewName\" val=\"IGD.WD1\"/>\n<DM name=\"WANDType\" val=\"4\"/>\n<D",
+      "duration_ms": 125,
+      "wall_time_ms": 168,
+      "logs": [
+        "Received 'zte_f600w_config.bin' (16,619 bytes, vendor_hint='auto')",
+        "[zte_conf] SUCCESS: Decompressed ZTE chunked zlib payload (65,536 bytes)"
+      ]
+    }
+  ]
+}
