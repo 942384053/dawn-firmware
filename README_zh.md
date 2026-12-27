@@ -6,6 +6,19 @@
 
 ---
 
+## 界面预览
+
+### 首页上传与任务历史
+![首页上传与任务历史](docs/screenshots/01-home-upload.png)
+
+### 固件分析与解密总览（以海康威视 `digicap.dav` 为例）
+![固件分析与解密总览](docs/screenshots/02-analysis-dashboard.png)
+
+### 交互式解包文件树与在线预览
+![交互式解包文件树](docs/screenshots/03-file-tree.png)
+
+---
+
 ## 核心特性
 
 1. **静态分析与香农熵引擎**

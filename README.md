@@ -2,6 +2,21 @@
 
 A local-first, extensible web platform for embedded firmware static analysis, Shannon entropy visualization, automated pseudo-encryption repair, multi-vendor proprietary decryption, router configuration decryption, and guarded recursive filesystem extraction — with built-in AI Agent / MCP structured JSON export.
 
+**English** | [中文](README_zh.md)
+
+---
+
+## Screenshots
+
+### Home Upload Workbench & Task History
+![Home Upload Workbench](docs/screenshots/01-home-upload.png)
+
+### Analysis & Decryption Overview (`hikvision_ar336_digicap.dav`)
+![Analysis Dashboard](docs/screenshots/02-analysis-dashboard.png)
+
+### Interactive File Tree Explorer & Preview
+![File Tree Explorer](docs/screenshots/03-file-tree.png)
+
 ---
 
 ## Key Features
